@@ -18,7 +18,9 @@
     "start": "node server/server.mjs",
     "postinstall": "node engine/setup.mjs",
     "make": "node cli.mjs make",
-    "jobs": "node cli.mjs list"
+    "jobs": "node cli.mjs list",
+    "tm": "node trendmind/cli.mjs",
+    "tm:test": "node --test \"trendmind/test/**/*.test.mjs\""
   },
   "engines": {
     "node": ">=22"

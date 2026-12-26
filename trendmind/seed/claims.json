@@ -1,0 +1,164 @@
+[
+  {
+    "id": "clm_demo_1",
+    "topicId": "topic_demo_1",
+    "text": "[DEMO] Phát biểu giữ chỗ 1 (loại verified_fact), không phải thông tin thật.",
+    "kind": "verified_fact",
+    "confidence": "high",
+    "evidence": [
+      {
+        "documentId": "doc_demo_1",
+        "quote": "Đoạn trích giữ chỗ 1, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_2",
+    "topicId": "topic_demo_1",
+    "text": "[DEMO] Phát biểu giữ chỗ 2 (loại inference), không phải thông tin thật.",
+    "kind": "inference",
+    "confidence": "low",
+    "evidence": [],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_3",
+    "topicId": "topic_demo_2",
+    "text": "[DEMO] Phát biểu giữ chỗ 3 (loại company_announcement), không phải thông tin thật.",
+    "kind": "company_announcement",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "documentId": "doc_demo_2",
+        "quote": "Đoạn trích giữ chỗ 2, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_4",
+    "topicId": "topic_demo_2",
+    "text": "[DEMO] Phát biểu giữ chỗ 4 (loại hypothesis), không phải thông tin thật.",
+    "kind": "hypothesis",
+    "confidence": "low",
+    "evidence": [],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_5",
+    "topicId": "topic_demo_3",
+    "text": "[DEMO] Phát biểu giữ chỗ 5 (loại independent_research), không phải thông tin thật.",
+    "kind": "independent_research",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "documentId": "doc_demo_3",
+        "quote": "Đoạn trích giữ chỗ 3, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_6",
+    "topicId": "topic_demo_3",
+    "text": "[DEMO] Phát biểu giữ chỗ 6 (loại prediction), không phải thông tin thật.",
+    "kind": "prediction",
+    "confidence": "low",
+    "evidence": [],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_7",
+    "topicId": "topic_demo_4",
+    "text": "[DEMO] Phát biểu giữ chỗ 7 (loại opinion), không phải thông tin thật.",
+    "kind": "opinion",
+    "confidence": "low",
+    "evidence": [
+      {
+        "documentId": "doc_demo_4",
+        "quote": "Đoạn trích giữ chỗ 4, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_8",
+    "topicId": "topic_demo_4",
+    "text": "[DEMO] Phát biểu giữ chỗ 8 (loại verified_fact), không phải thông tin thật.",
+    "kind": "verified_fact",
+    "confidence": "high",
+    "evidence": [
+      {
+        "documentId": "doc_demo_10",
+        "quote": "Đoạn trích giữ chỗ 10, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_9",
+    "topicId": "topic_demo_5",
+    "text": "[DEMO] Phát biểu giữ chỗ 9 (loại hypothesis), không phải thông tin thật.",
+    "kind": "hypothesis",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "documentId": "doc_demo_5",
+        "quote": "Đoạn trích giữ chỗ 5, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_10",
+    "topicId": "topic_demo_5",
+    "text": "[DEMO] Phát biểu giữ chỗ 10 (loại inference), không phải thông tin thật.",
+    "kind": "inference",
+    "confidence": "medium",
+    "evidence": [],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_11",
+    "topicId": "topic_demo_6",
+    "text": "[DEMO] Phát biểu giữ chỗ 11 (loại company_announcement), không phải thông tin thật.",
+    "kind": "company_announcement",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "documentId": "doc_demo_6",
+        "quote": "Đoạn trích giữ chỗ 6, không phải nội dung thật",
+        "locator": "demo"
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  },
+  {
+    "id": "clm_demo_12",
+    "topicId": "topic_demo_6",
+    "text": "[DEMO] Phát biểu giữ chỗ 12 (loại prediction), không phải thông tin thật.",
+    "kind": "prediction",
+    "confidence": "low",
+    "evidence": [],
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "demo": true
+  }
+]

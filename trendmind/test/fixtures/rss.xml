@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FIXTURE: tự viết cho test, không phải dữ liệu thật -->
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Fixture Tech News</title>
+    <link>https://fixture.example/</link>
+    <item>
+      <title><![CDATA[CDATA Title & <b>bold</b>]]></title>
+      <link>https://www.fixture.example/posts/one?utm_source=rss&amp;utm_medium=feed</link>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 GMT</pubDate>
+      <dc:creator>Ada Fixture</dc:creator>
+      <description><![CDATA[<p>Hello <em>world</em> from CDATA.</p>]]></description>
+    </item>
+    <item>
+      <title>Entities &amp; more &#8211; caf&#xE9; &lt;3</title>
+      <link>https://fixture.example/posts/two</link>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Escaped &amp;amp; html &lt;b&gt;body&lt;/b&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>No pubDate here</title>
+      <link>https://fixture.example/posts/three</link>
+      <description>Missing date item.</description>
+    </item>
+    <item>
+      <title>Junk pubDate</title>
+      <link>https://fixture.example/posts/four</link>
+      <pubDate>not a date at all</pubDate>
+    </item>
+    <item>
+      <title>Same article with tracking</title>
+      <link>http://fixture.example/posts/one/?utm_campaign=x#frag</link>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Non-http link skipped</title>
+      <link>ftp://fixture.example/file.txt</link>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Guid permalink fallback</title>
+      <guid isPermaLink="true">https://fixture.example/posts/guid</guid>
+      <dc:date>2026-12-09T01:02:03Z</dc:date>
+    </item>
+    <item>
+      <title>No url at all</title>
+      <guid isPermaLink="false">tag:fixture,2026:abc</guid>
+    </item>
+  </channel>
+</rss>

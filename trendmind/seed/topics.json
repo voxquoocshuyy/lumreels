@@ -1,0 +1,50 @@
+[
+  {
+    "id": "topic_demo_1",
+    "category": "ai-ecosystem",
+    "slug": "demo-ai-ecosystem",
+    "title": "[DEMO] Chủ đề giữ chỗ: hệ sinh thái AI",
+    "status": "new",
+    "demo": true
+  },
+  {
+    "id": "topic_demo_2",
+    "category": "ai-seo-geo",
+    "slug": "demo-ai-seo-geo",
+    "title": "[DEMO] Chủ đề giữ chỗ: SEO/GEO cho AI",
+    "status": "new",
+    "demo": true
+  },
+  {
+    "id": "topic_demo_3",
+    "category": "ai-agents",
+    "slug": "demo-ai-agents",
+    "title": "[DEMO] Chủ đề giữ chỗ: AI agents",
+    "status": "new",
+    "demo": true
+  },
+  {
+    "id": "topic_demo_4",
+    "category": "ai-wallet",
+    "slug": "demo-ai-wallet",
+    "title": "[DEMO] Chủ đề giữ chỗ: ví AI",
+    "status": "new",
+    "demo": true
+  },
+  {
+    "id": "topic_demo_5",
+    "category": "agent-economy",
+    "slug": "demo-agent-economy",
+    "title": "[DEMO] Chủ đề giữ chỗ: kinh tế agent",
+    "status": "new",
+    "demo": true
+  },
+  {
+    "id": "topic_demo_6",
+    "category": "ai-business",
+    "slug": "demo-ai-business",
+    "title": "[DEMO] Chủ đề giữ chỗ: AI trong kinh doanh",
+    "status": "new",
+    "demo": true
+  }
+]

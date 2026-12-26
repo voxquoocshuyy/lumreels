@@ -1,0 +1,216 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "script_real_ai-radar",
+    "ideaId": "idea_real_ai-radar",
+    "topicId": "topic_real_seo",
+    "series": "ai-radar",
+    "angle": "Đặt cạnh nhau lời Google, kết quả một bài báo học thuật và tài liệu crawler, nói rõ cái gì đã đo được và cái gì chưa",
+    "title": "GEO có phải môn mới, hay vẫn chỉ là SEO?",
+    "hook3s": "GEO là môn mới, hay vẫn chỉ là SEO?",
+    "script30": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Còn một bài báo KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo trên sản phẩm thật, nên hãy đọc nguồn gốc trước khi tin.",
+    "script45": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo hiệu quả trên sản phẩm thật. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT. Hãy đọc tài liệu gốc trước khi chỉnh robots.txt.",
+    "script60": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo hiệu quả trên sản phẩm thật. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT, nhưng vẫn có thể xuất hiện dưới dạng liên kết điều hướng. Vì vậy, trước khi chỉnh robots.txt hay mua dịch vụ GEO, bạn nên đọc tài liệu gốc của từng nhà cung cấp và tự kiểm tra kết quả trên site của mình.",
+    "voiceover": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo hiệu quả trên sản phẩm thật. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT, nhưng vẫn có thể xuất hiện dưới dạng liên kết điều hướng. Vì vậy, trước khi chỉnh robots.txt hay mua dịch vụ GEO, bạn nên đọc tài liệu gốc của từng nhà cung cấp và tự kiểm tra kết quả trên site của mình.",
+    "caption": "GEO là môn mới hay vẫn chỉ là SEO? Google và một bài báo KDD 2024 nhìn GEO ở hai góc khác nhau; trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo trên sản phẩm thật. Nguồn nằm trong phần trích dẫn.",
+    "cta": "Lưu video này và đọc tài liệu gốc trước khi chỉnh robots.txt.",
+    "hashtags": [
+      "#GEO",
+      "#SEO",
+      "#AIsearch",
+      "#AIRadar"
+    ],
+    "visuals": [
+      "Hai cột đối chiếu: \"Google nói\" và \"Bài báo GEO đo\"",
+      "Hiện nhãn loại claim: công bố công ty, nghiên cứu, suy luận",
+      "Gạch chân cụm \"trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo trên sản phẩm thật\"",
+      "Màn hình kết: nhắc đọc tài liệu gốc"
+    ],
+    "platformVariants": {
+      "youtubeShorts": {
+        "hook": "GEO là môn mới, hay vẫn chỉ là SEO?",
+        "caption": "GEO là môn mới hay vẫn chỉ là SEO? So sánh lời Google với một bài báo KDD 2024. #Shorts #GEO"
+      },
+      "facebookReels": {
+        "hook": "Google nói gì về GEO?",
+        "caption": "Google nói tối ưu cho tìm kiếm AI vẫn là SEO; một bài báo học thuật đo được mức tăng hiển thị tới 40% trên benchmark. Bạn nghiêng về phía nào?"
+      },
+      "instagramReels": {
+        "hook": "GEO: môn mới hay SEO?",
+        "caption": "Hai góc nhìn về GEO và điều chúng tôi chưa thấy dữ liệu đo. Lưu lại để đọc nguồn gốc. #GEO #SEO #AIsearch"
+      }
+    },
+    "citations": [
+      "clm_real_seo_01",
+      "clm_real_seo_02",
+      "clm_real_seo_04",
+      "clm_real_seo_06",
+      "clm_real_seo_10"
+    ],
+    "status": "draft",
+    "issues": [],
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "updatedAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  },
+  {
+    "schemaVersion": 1,
+    "id": "script_real_ai-business-shift",
+    "ideaId": "idea_real_ai-business-shift",
+    "topicId": "topic_real_biz",
+    "series": "ai-business-shift",
+    "angle": "Giải thích vì sao hai con số có thể không so sánh trực tiếp được, rồi chỉ ra công cụ hỗ trợ trong Luật AI của Việt Nam theo mô tả của Cổng thông tin Chính phủ",
+    "title": "88% hay 19.95%: doanh nghiệp đã dùng AI chưa?",
+    "hook3s": "88% hay 19.95%: doanh nghiệp dùng AI tới đâu?",
+    "script30": "Doanh nghiệp dùng AI tới đâu? AI Index 2026 nêu mức áp dụng ở cấp tổ chức đạt 88%, còn Eurostat ghi nhận 19.95% doanh nghiệp EU từ 10 lao động trở lên dùng AI trong năm 2025. Hai con số có thể khác về tổng thể và định nghĩa, nên không so sánh trực tiếp được. Vì vậy, đừng kết luận AI đã phổ biến hay chưa chỉ từ một con số. Hãy xem ai đo, đo ai và đo cái gì.",
+    "script45": "Doanh nghiệp dùng AI tới đâu? AI Index 2025 cho biết 78% tổ chức báo cáo có dùng AI trong năm 2024, tăng từ 55% năm trước. AI Index 2026 nêu mức áp dụng ở cấp tổ chức đạt 88%, còn Eurostat ghi nhận 19.95% doanh nghiệp EU từ 10 lao động trở lên dùng AI trong năm 2025. Hai con số này có thể khác về tổng thể, năm và định nghĩa, nên không so sánh trực tiếp được. Đừng kết luận AI đã phổ biến hay chưa chỉ từ một con số. Hãy xem ai đo, đo ai và đo cái gì.",
+    "script60": "Doanh nghiệp dùng AI tới đâu? AI Index 2025 cho biết 78% tổ chức báo cáo có dùng AI trong năm 2024, tăng từ 55% năm trước. AI Index 2026 nêu mức áp dụng ở cấp tổ chức đạt 88%, còn Eurostat ghi nhận 19.95% doanh nghiệp EU từ 10 lao động trở lên dùng AI trong năm 2025. Hai con số này có thể khác về tổng thể, năm và định nghĩa, nên không so sánh trực tiếp được. Đừng kết luận AI đã phổ biến hay chưa chỉ từ một con số. Với Việt Nam, theo Cổng thông tin Chính phủ, Luật Trí tuệ nhân tạo có cơ chế AI Voucher hỗ trợ doanh nghiệp áp dụng AI, nhưng chúng tôi chưa tìm được thống kê độc lập về mức áp dụng của doanh nghiệp Việt Nam. Hãy luôn hỏi: ai đo, đo ai và đo cái gì.",
+    "voiceover": "Doanh nghiệp dùng AI tới đâu? AI Index 2025 cho biết 78% tổ chức báo cáo có dùng AI trong năm 2024, tăng từ 55% năm trước. AI Index 2026 nêu mức áp dụng ở cấp tổ chức đạt 88%, còn Eurostat ghi nhận 19.95% doanh nghiệp EU từ 10 lao động trở lên dùng AI trong năm 2025. Hai con số này có thể khác về tổng thể, năm và định nghĩa, nên không so sánh trực tiếp được. Đừng kết luận AI đã phổ biến hay chưa chỉ từ một con số. Với Việt Nam, theo Cổng thông tin Chính phủ, Luật Trí tuệ nhân tạo có cơ chế AI Voucher hỗ trợ doanh nghiệp áp dụng AI, nhưng chúng tôi chưa tìm được thống kê độc lập về mức áp dụng của doanh nghiệp Việt Nam. Hãy luôn hỏi: ai đo, đo ai và đo cái gì.",
+    "caption": "Các báo cáo có thể đo theo cách khác nhau: 88% ở cấp tổ chức (AI Index 2026), 19.95% doanh nghiệp EU từ 10 lao động trở lên (Eurostat, 2025). Đừng trích một con số lẻ. Nguồn nằm trong phần trích dẫn.",
+    "cta": "Chia sẻ cho người hay trích số liệu AI mà không hỏi nguồn.",
+    "hashtags": [
+      "#AIBusiness",
+      "#AIAdoption",
+      "#DoanhNghiep",
+      "#AIBusinessShift"
+    ],
+    "visuals": [
+      "Hai thanh số liệu cạnh nhau kèm nhãn nguồn và năm",
+      "Dấu hỏi lớn: \"ai đo, đo ai, đo cái gì?\"",
+      "Thẻ \"Luật AI Việt Nam: AI Voucher (theo Cổng thông tin Chính phủ)\"",
+      "Màn hình kết: nhắc chưa có số liệu độc lập về Việt Nam"
+    ],
+    "platformVariants": {
+      "youtubeShorts": {
+        "hook": "88% hay 19.95%?",
+        "caption": "Doanh nghiệp dùng AI tới đâu? Hai con số, có thể hai cách đo. #Shorts #AIBusiness"
+      },
+      "facebookReels": {
+        "hook": "Đừng trích một con số AI lẻ",
+        "caption": "AI Index 2026 nêu 88% ở cấp tổ chức, Eurostat ghi nhận 19.95% doanh nghiệp EU từ 10 lao động trở lên năm 2025. Hai cách đo có thể khác nhau. Bạn từng thấy số nào bị trích sai?"
+      },
+      "instagramReels": {
+        "hook": "Ai đo, đo ai, đo cái gì?",
+        "caption": "Số liệu áp dụng AI chênh nhau, có thể do khác cách đo. Lưu lại để đọc nguồn. #AIBusiness #AIAdoption"
+      }
+    },
+    "citations": [
+      "clm_real_biz_01",
+      "clm_real_biz_02",
+      "clm_real_biz_03",
+      "clm_real_biz_08",
+      "clm_real_biz_06"
+    ],
+    "status": "draft",
+    "issues": [],
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "updatedAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  },
+  {
+    "schemaVersion": 1,
+    "id": "script_real_agent-economy",
+    "ideaId": "idea_real_agent-economy",
+    "topicId": "topic_real_eco2",
+    "series": "agent-economy",
+    "angle": "Nêu những gì có tài liệu, chỉ ra con số tự công bố và phát biểu của chính Visa về sự \"nhầm lẫn\", rồi gắn nhãn giả thuyết",
+    "title": "Agent mua hàng thay bạn: dữ kiện nào, giả thuyết nào?",
+    "hook3s": "Agent mua hàng thay bạn: đã có thị trường chưa?",
+    "script30": "Agent mua hàng thay bạn: đã có thị trường chưa? Một nhà cung cấp tự công bố đã xử lý hơn 100 triệu thanh toán x402. Nhưng đó là số liệu tự nêu, chưa kiểm chứng độc lập. Chính Visa cũng cho biết ngành đang có sự nhầm lẫn ngày càng lớn, luật chơi chưa rõ. Vì vậy, đây vẫn là giả thuyết; chúng tôi chưa thấy bằng chứng độc lập cho một thị trường đã thành hình.",
+    "script45": "Agent mua hàng thay bạn: đã có thị trường chưa? Một nhà cung cấp tự công bố đã xử lý hơn 100 triệu thanh toán x402. Nhưng đó là số liệu tự nêu, chưa kiểm chứng độc lập, và không cho biết giá trị hay mục đích giao dịch. Chính Visa cũng cho biết ngành đang có sự nhầm lẫn ngày càng lớn, luật chơi chưa rõ và cách tiếp cận còn phân mảnh. Vì vậy, đây vẫn là giả thuyết; chúng tôi chưa thấy bằng chứng độc lập cho một thị trường đã thành hình. Một điều cần nhớ: trong bộ nguồn này, phần lớn nguồn đến từ các bên đang xây hạ tầng này.",
+    "script60": "Agent mua hàng thay bạn: đã có thị trường chưa? Một nhà cung cấp tự công bố đã xử lý hơn 100 triệu thanh toán x402. Nhưng đó là số liệu tự nêu, chưa kiểm chứng độc lập, và không cho biết giá trị hay mục đích giao dịch. Chính Visa cũng cho biết ngành đang có sự nhầm lẫn ngày càng lớn, luật chơi chưa rõ và cách tiếp cận còn phân mảnh. Vì vậy, đây vẫn là giả thuyết; chúng tôi chưa thấy bằng chứng độc lập cho một thị trường đã thành hình. Một điều cần nhớ: trong bộ nguồn này, phần lớn nguồn đến từ các bên đang xây hoặc bán hạ tầng agentic commerce, nên có lợi ích riêng. Khi thấy một con số tăng trưởng, hãy hỏi nguồn độc lập đâu, và coi nó là chưa xác minh cho tới khi có.",
+    "voiceover": "Agent mua hàng thay bạn: đã có thị trường chưa? Một nhà cung cấp tự công bố đã xử lý hơn 100 triệu thanh toán x402. Nhưng đó là số liệu tự nêu, chưa kiểm chứng độc lập, và không cho biết giá trị hay mục đích giao dịch. Chính Visa cũng cho biết ngành đang có sự nhầm lẫn ngày càng lớn, luật chơi chưa rõ và cách tiếp cận còn phân mảnh. Vì vậy, đây vẫn là giả thuyết; chúng tôi chưa thấy bằng chứng độc lập cho một thị trường đã thành hình. Một điều cần nhớ: trong bộ nguồn này, phần lớn nguồn đến từ các bên đang xây hoặc bán hạ tầng agentic commerce, nên có lợi ích riêng. Khi thấy một con số tăng trưởng, hãy hỏi nguồn độc lập đâu, và coi nó là chưa xác minh cho tới khi có.",
+    "caption": "Agentic payments: có tài liệu giao thức, có con số tự công bố, nhưng trong các nguồn chúng tôi xem, chưa thấy bằng chứng độc lập cho một thị trường đã thành hình. Đây là giả thuyết. Nguồn nằm trong phần trích dẫn.",
+    "cta": "Theo dõi series Agent Economy để xem giả thuyết nào được kiểm chứng.",
+    "hashtags": [
+      "#AgentEconomy",
+      "#AgenticCommerce",
+      "#AIpayments",
+      "#x402"
+    ],
+    "visuals": [
+      "Hai cột: \"Có tài liệu\" và \"Mới là giả thuyết\"",
+      "Gắn nhãn \"tự công bố, chưa kiểm chứng độc lập\" lên con số",
+      "Trích nguyên câu của Visa về sự nhầm lẫn của ngành",
+      "Màn hình kết: dấu \"giả thuyết\""
+    ],
+    "platformVariants": {
+      "youtubeShorts": {
+        "hook": "Agent mua hàng: đã có thị trường chưa?",
+        "caption": "Dữ kiện và giả thuyết về agentic payments. Trong bộ nguồn chưa thấy nguồn độc lập. #Shorts #AgentEconomy"
+      },
+      "facebookReels": {
+        "hook": "Agent mua hàng thay bạn?",
+        "caption": "Một con số tự công bố và việc Visa cho biết ngành đang nhầm lẫn: đây vẫn là giả thuyết. Bạn đã từng để agent thanh toán chưa?"
+      },
+      "instagramReels": {
+        "hook": "Giả thuyết, chưa phải thị trường",
+        "caption": "Agentic payments: tài liệu có; bằng chứng độc lập thì chúng tôi chưa thấy. #AgentEconomy #AgenticCommerce"
+      }
+    },
+    "citations": [
+      "clm_real_eco2_03",
+      "clm_real_eco2_06",
+      "clm_real_eco2_08",
+      "clm_real_eco2_10"
+    ],
+    "status": "draft",
+    "issues": [],
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "updatedAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  },
+  {
+    "schemaVersion": 1,
+    "id": "script_real_build-with-ai",
+    "ideaId": "idea_real_build-with-ai",
+    "topicId": "topic_real_agt",
+    "series": "build-with-ai",
+    "angle": "Rút ba điều từ blog của Anthropic và đặc tả MCP: giữ đơn giản, xin xác nhận trước khi gọi tool, coi mô tả tool là không đáng tin",
+    "title": "3 điều tài liệu gốc khuyên khi xây AI agent",
+    "hook3s": "3 điều tài liệu gốc khuyên khi xây AI agent.",
+    "script30": "3 điều tài liệu gốc khuyên khi xây AI agent. Một, theo Anthropic, hãy tìm giải pháp đơn giản nhất có thể, và đôi khi là không cần hệ agentic. Hai, đặc tả MCP nêu nguyên tắc rằng host phải có sự đồng ý rõ ràng của người dùng trước khi gọi tool (MCP không tự cưỡng chế ở mức giao thức). Ba, mô tả hành vi của tool nên được coi là không đáng tin, trừ khi lấy từ server đáng tin.",
+    "script45": "3 điều tài liệu gốc khuyên khi xây AI agent. Một, theo Anthropic, hãy tìm giải pháp đơn giản nhất có thể và chỉ tăng độ phức tạp khi cần; đôi khi điều đó nghĩa là không xây hệ agentic. Hai, đặc tả MCP nêu nguyên tắc rằng host phải có sự đồng ý rõ ràng của người dùng trước khi gọi bất kỳ tool nào. Ba, mô tả hành vi của tool, ví dụ annotations, nên được coi là không đáng tin, trừ khi lấy từ server đáng tin. Đây là điều các tài liệu gốc viết, và đặc tả nói MCP không tự cưỡng chế các nguyên tắc này ở mức giao thức.",
+    "script60": "3 điều tài liệu gốc khuyên khi xây AI agent. Một, theo Anthropic, hãy tìm giải pháp đơn giản nhất có thể và chỉ tăng độ phức tạp khi cần; đôi khi điều đó nghĩa là không xây hệ agentic. Hai, đặc tả MCP nêu nguyên tắc rằng host phải có sự đồng ý rõ ràng của người dùng trước khi gọi bất kỳ tool nào. Ba, mô tả hành vi của tool, ví dụ annotations, nên được coi là không đáng tin, trừ khi lấy từ server đáng tin. Đây là điều các tài liệu gốc viết, và đặc tả nói MCP không tự cưỡng chế các nguyên tắc này ở mức giao thức. Nếu bạn chuẩn bị nối agent với nhiều server bên thứ ba, hãy đọc phần bảo mật của đặc tả trước, rồi bắt đầu từ một workflow nhỏ có bước xác nhận.",
+    "voiceover": "3 điều tài liệu gốc khuyên khi xây AI agent. Một, theo Anthropic, hãy tìm giải pháp đơn giản nhất có thể và chỉ tăng độ phức tạp khi cần; đôi khi điều đó nghĩa là không xây hệ agentic. Hai, đặc tả MCP nêu nguyên tắc rằng host phải có sự đồng ý rõ ràng của người dùng trước khi gọi bất kỳ tool nào. Ba, mô tả hành vi của tool, ví dụ annotations, nên được coi là không đáng tin, trừ khi lấy từ server đáng tin. Đây là điều các tài liệu gốc viết, và đặc tả nói MCP không tự cưỡng chế các nguyên tắc này ở mức giao thức. Nếu bạn chuẩn bị nối agent với nhiều server bên thứ ba, hãy đọc phần bảo mật của đặc tả trước, rồi bắt đầu từ một workflow nhỏ có bước xác nhận.",
+    "caption": "3 điều rút từ blog của Anthropic và đặc tả MCP: giữ đơn giản, xin xác nhận trước khi gọi tool, coi mô tả tool là không đáng tin. MCP không tự cưỡng chế ở mức giao thức. Đọc nguồn gốc trong phần trích dẫn.",
+    "cta": "Lưu lại checklist này trước khi nối agent với server bên thứ ba.",
+    "hashtags": [
+      "#BuildWithAI",
+      "#AIagent",
+      "#MCP",
+      "#agenticAI"
+    ],
+    "visuals": [
+      "Ba thẻ đánh số 1, 2, 3 kèm câu trích ngắn",
+      "Sơ đồ: người dùng xác nhận trước khi tool chạy",
+      "Biểu tượng cảnh báo cạnh \"mô tả tool không đáng tin\"",
+      "Màn hình kết: link tới tài liệu gốc"
+    ],
+    "platformVariants": {
+      "youtubeShorts": {
+        "hook": "3 điều khi xây AI agent",
+        "caption": "3 điều tài liệu gốc khuyên khi xây AI agent. #Shorts #BuildWithAI #MCP"
+      },
+      "facebookReels": {
+        "hook": "Xây agent: đừng bỏ qua 3 điều này",
+        "caption": "Giữ đơn giản, xin xác nhận trước khi gọi tool, coi mô tả tool là không đáng tin. Bạn đã xây agent chưa?"
+      },
+      "instagramReels": {
+        "hook": "Checklist xây AI agent",
+        "caption": "3 điều từ Anthropic và đặc tả MCP. Lưu lại. #BuildWithAI #AIagent #MCP"
+      }
+    },
+    "citations": [
+      "clm_real_agt_01",
+      "clm_real_agt_03",
+      "clm_real_agt_04",
+      "clm_real_agt_10"
+    ],
+    "status": "draft",
+    "issues": [],
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "updatedAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  }
+]

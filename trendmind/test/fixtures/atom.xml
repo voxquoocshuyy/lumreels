@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FIXTURE: tự viết cho test, không phải dữ liệu thật -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fixture Atom Blog</title>
+  <link rel="self" href="https://atom.fixture.example/feed.xml"/>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <entry>
+    <title type="html">Atom &amp; entry one</title>
+    <link rel="self" href="https://atom.fixture.example/self-one"/>
+    <link rel="alternate" type="text/html" href="https://atom.fixture.example/a/one?utm_source=x"/>
+    <published>2026-12-10T12:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <author><name>Grace Fixture</name></author>
+    <summary><![CDATA[<div>Atom <b>summary</b> text</div>]]></summary>
+  </entry>
+  <entry>
+    <title>Atom entry without dates</title>
+    <link href="https://atom.fixture.example/a/two"/>
+    <content type="html">&lt;p&gt;Content only&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Atom junk date</title>
+    <link rel="alternate" href="https://atom.fixture.example/a/three"/>
+    <published>yesterday-ish</published>
+  </entry>
+  <entry>
+    <title>Atom updated only</title>
+    <link rel="alternate" href="https://atom.fixture.example/a/four"/>
+    <updated>2026-12-08T05:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Atom non-http</title>
+    <link rel="alternate" href="javascript:alert(1)"/>
+    <published>2026-12-10T12:00:00Z</published>
+  </entry>
+</feed>

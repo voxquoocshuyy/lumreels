@@ -1,0 +1,172 @@
+[
+  {
+    "id": "doc_demo_1",
+    "sourceId": "src_hn",
+    "url": "https://example.com/demo/doc-1",
+    "canonicalUrl": "https://example.com/demo/doc-1",
+    "title": "[DEMO] Tài liệu giữ chỗ 1",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-1",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 1, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_1"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_2",
+    "sourceId": "src_arxiv",
+    "url": "https://example.com/demo/doc-2",
+    "canonicalUrl": "https://example.com/demo/doc-2",
+    "title": "[DEMO] Tài liệu giữ chỗ 2",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-02T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-2",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 2, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_2"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_3",
+    "sourceId": "src_github",
+    "url": "https://example.com/demo/doc-3",
+    "canonicalUrl": "https://example.com/demo/doc-3",
+    "title": "[DEMO] Tài liệu giữ chỗ 3",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-03T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-3",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 3, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_3"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_4",
+    "sourceId": "src_demo_rss",
+    "url": "https://example.com/demo/doc-4",
+    "canonicalUrl": "https://example.com/demo/doc-4",
+    "title": "[DEMO] Tài liệu giữ chỗ 4",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-04T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-4",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 4, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_4"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_5",
+    "sourceId": "src_demo_news",
+    "url": "https://example.com/demo/doc-5",
+    "canonicalUrl": "https://example.com/demo/doc-5",
+    "title": "[DEMO] Tài liệu giữ chỗ 5",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-05T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-5",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 5, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_5"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_6",
+    "sourceId": "src_hn",
+    "url": "https://example.com/demo/doc-6",
+    "canonicalUrl": "https://example.com/demo/doc-6",
+    "title": "[DEMO] Tài liệu giữ chỗ 6",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-06T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-6",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 6, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_6"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_7",
+    "sourceId": "src_arxiv",
+    "url": "https://example.com/demo/doc-7",
+    "canonicalUrl": "https://example.com/demo/doc-7",
+    "title": "[DEMO] Tài liệu giữ chỗ 7",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-07T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-7",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 7, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_1"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_8",
+    "sourceId": "src_github",
+    "url": "https://example.com/demo/doc-8",
+    "canonicalUrl": "https://example.com/demo/doc-8",
+    "title": "[DEMO] Tài liệu giữ chỗ 8",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-08T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-8",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 8, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_2"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_9",
+    "sourceId": "src_demo_rss",
+    "url": "https://example.com/demo/doc-9",
+    "canonicalUrl": "https://example.com/demo/doc-9",
+    "title": "[DEMO] Tài liệu giữ chỗ 9",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-09T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-9",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 9, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_3"
+    ],
+    "demo": true
+  },
+  {
+    "id": "doc_demo_10",
+    "sourceId": "src_demo_news",
+    "url": "https://example.com/demo/doc-10",
+    "canonicalUrl": "https://example.com/demo/doc-10",
+    "title": "[DEMO] Tài liệu giữ chỗ 10",
+    "publisher": "Nhà xuất bản giữ chỗ (demo)",
+    "publishedAt": "2026-01-10T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T00:00:00.000Z",
+    "contentHash": "demo-hash-10",
+    "excerpt": "[DEMO] Đoạn trích giữ chỗ 10, không phải nội dung thật.",
+    "topicIds": [
+      "topic_demo_4"
+    ],
+    "demo": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "src_hn",
+    "type": "api",
+    "name": "Hacker News API",
+    "url": "https://hacker-news.firebaseio.com/v0",
+    "tier": 2,
+    "enabled": true,
+    "verified": true,
+    "notes": "Đã xác minh (ledger). Bản ghi catalog demo.",
+    "failCount": 0,
+    "demo": true
+  },
+  {
+    "id": "src_arxiv",
+    "type": "api",
+    "name": "arXiv API",
+    "url": "https://export.arxiv.org/api/query",
+    "tier": 1,
+    "enabled": true,
+    "verified": true,
+    "notes": "Đã xác minh (ledger). Bản ghi catalog demo.",
+    "failCount": 0,
+    "demo": true
+  },
+  {
+    "id": "src_github",
+    "type": "api",
+    "name": "GitHub API",
+    "url": "https://api.github.com",
+    "tier": 2,
+    "enabled": true,
+    "verified": true,
+    "notes": "Đã xác minh (ledger). Bản ghi catalog demo.",
+    "failCount": 0,
+    "demo": true
+  },
+  {
+    "id": "src_demo_rss",
+    "type": "rss",
+    "name": "[DEMO] Blog RSS giữ chỗ",
+    "url": "https://example.com/demo/feed.xml",
+    "tier": 2,
+    "enabled": true,
+    "verified": false,
+    "notes": "Nguồn giữ chỗ, chưa xác minh.",
+    "failCount": 0,
+    "demo": true
+  },
+  {
+    "id": "src_demo_news",
+    "type": "rss",
+    "name": "[DEMO] Trang tin giữ chỗ",
+    "url": "https://example.com/demo/news.xml",
+    "tier": 3,
+    "enabled": true,
+    "verified": false,
+    "notes": "Nguồn giữ chỗ, chưa xác minh.",
+    "failCount": 0,
+    "demo": true
+  },
+  {
+    "id": "src_demo_vendor",
+    "type": "rss",
+    "name": "[DEMO] Blog nhà cung cấp giữ chỗ",
+    "url": "https://example.com/demo/vendor.xml",
+    "tier": 1,
+    "enabled": true,
+    "verified": false,
+    "notes": "Nguồn giữ chỗ, chưa xác minh.",
+    "failCount": 0,
+    "demo": true
+  }
+]

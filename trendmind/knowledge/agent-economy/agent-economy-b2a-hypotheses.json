@@ -1,0 +1,30 @@
+{
+  "topicId": "topic_real_eco2",
+  "category": "agent-economy",
+  "slug": "agent-economy-b2a-hypotheses",
+  "title": "Kinh tế agent / B2A: cái gì đã có tài liệu, cái gì mới chỉ là giả thuyết",
+  "lastUpdated": "2026-12-12T08:36:30.979Z",
+  "claimIds": [
+    "clm_real_eco2_01",
+    "clm_real_eco2_02",
+    "clm_real_eco2_03",
+    "clm_real_eco2_04",
+    "clm_real_eco2_05",
+    "clm_real_eco2_06",
+    "clm_real_eco2_07",
+    "clm_real_eco2_08",
+    "clm_real_eco2_09",
+    "clm_real_eco2_10",
+    "clm_real_eco2_11",
+    "clm_real_eco2_12"
+  ],
+  "documentIds": [
+    "doc_real_x402org",
+    "doc_real_visa",
+    "doc_real_ap2",
+    "doc_real_a2a",
+    "doc_real_cdpx402",
+    "doc_real_bcg"
+  ],
+  "schemaVersion": 1
+}

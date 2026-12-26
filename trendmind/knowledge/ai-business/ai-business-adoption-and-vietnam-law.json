@@ -1,0 +1,27 @@
+{
+  "topicId": "topic_real_biz",
+  "category": "ai-business",
+  "slug": "ai-business-adoption-and-vietnam-law",
+  "title": "AI trong doanh nghiệp: số liệu áp dụng khác nhau thế nào và khung pháp lý AI của Việt Nam",
+  "lastUpdated": "2026-12-12T08:36:30.979Z",
+  "claimIds": [
+    "clm_real_biz_01",
+    "clm_real_biz_02",
+    "clm_real_biz_03",
+    "clm_real_biz_04",
+    "clm_real_biz_05",
+    "clm_real_biz_06",
+    "clm_real_biz_07",
+    "clm_real_biz_08",
+    "clm_real_biz_09",
+    "clm_real_biz_10"
+  ],
+  "documentIds": [
+    "doc_real_aiindex25",
+    "doc_real_aiindex26",
+    "doc_real_eurostat",
+    "doc_real_econindex",
+    "doc_real_vnlaw"
+  ],
+  "schemaVersion": 1
+}

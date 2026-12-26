@@ -1,0 +1,12 @@
+{
+  "_fixture": "FIXTURE tự viết cho test, nội dung giả, không phải dữ liệu thật",
+  "topstories": [9001, 9002, 9003, 9004, 9005, 9006],
+  "items": {
+    "9001": {"id": 9001, "type": "story", "by": "fixture_a", "time": 1765440000, "title": "Show HN: Fixture AI agent toolkit", "url": "https://fixture.example/agent-toolkit?utm_source=hn", "score": 320, "descendants": 85},
+    "9002": {"id": 9002, "type": "story", "by": "fixture_b", "time": 1765443600, "title": "Ask HN: Fixture question without url", "text": "body", "score": 120, "descendants": 40},
+    "9003": {"id": 9003, "type": "story", "by": "fixture_c", "time": 1765447200, "title": "Low score fixture story", "url": "https://fixture.example/low", "score": 12, "descendants": 1},
+    "9004": {"id": 9004, "type": "story", "by": "fixture_d", "time": 1765450800, "title": "Dead fixture story", "url": "https://fixture.example/dead", "score": 500, "dead": true},
+    "9005": {"id": 9005, "type": "job", "by": "fixture_e", "time": 1765454400, "title": "Fixture job posting", "url": "https://fixture.example/job", "score": 200},
+    "9006": {"id": 9006, "type": "story", "by": "fixture_f", "title": "Fixture story without time", "url": "https://fixture.example/notime", "score": 90, "descendants": 3}
+  }
+}

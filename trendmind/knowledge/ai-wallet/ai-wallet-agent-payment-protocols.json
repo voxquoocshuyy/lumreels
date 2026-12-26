@@ -1,0 +1,28 @@
+{
+  "topicId": "topic_real_wal",
+  "category": "ai-wallet",
+  "slug": "ai-wallet-agent-payment-protocols",
+  "title": "Ví và thanh toán cho AI agent: x402, AP2, ACP và Stripe",
+  "lastUpdated": "2026-12-12T08:36:30.979Z",
+  "claimIds": [
+    "clm_real_wal_01",
+    "clm_real_wal_02",
+    "clm_real_wal_03",
+    "clm_real_wal_04",
+    "clm_real_wal_05",
+    "clm_real_wal_06",
+    "clm_real_wal_07",
+    "clm_real_wal_08",
+    "clm_real_wal_09",
+    "clm_real_wal_10",
+    "clm_real_wal_11"
+  ],
+  "documentIds": [
+    "doc_real_x402gh",
+    "doc_real_cdpx402",
+    "doc_real_ap2",
+    "doc_real_acp",
+    "doc_real_stripe"
+  ],
+  "schemaVersion": 1
+}

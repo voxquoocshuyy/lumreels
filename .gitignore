@@ -55,3 +55,10 @@ longs/
 # kho cảnh b-roll của người dùng (edit/broll.mjs)
 broll-lib/
 /dist/
+
+# TRENDMIND: dữ liệu chạy + cấu hình cục bộ
+trendmind/data/
+trendmind.config.json
+
+# TRENDMIND: báo cáo sinh tự động (giống data/)
+trendmind/knowledge/reports/

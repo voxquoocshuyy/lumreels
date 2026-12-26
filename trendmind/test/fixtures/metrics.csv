@@ -1,0 +1,8 @@
+﻿publicationId,platform,capturedAt,views,reach,avgWatchTimeS,retention,completionRate,likes,comments,shares,saves,followersGained,notes
+pub_demo_1,youtube_shorts,2026-12-01T00:00:00Z,1200,900,14.5,45%,0.32,80,6,5,7,3,"giá, rẻ"
+pub_demo_2,facebook_reels,2026-12-01,800,,9.2,38,25,40,2,1,3,0,Việt Nam rất hay
+pub_demo_3,instagram_reels,2026-12-01T00:00:00Z,abc,500,7,0.4,0.2,10,1,1,1,0,lỗi views
+pub_demo_1,tiktok,2026-12-02T00:00:00Z,100,90,5,0.4,0.2,1,1,1,1,0,nền tảng lạ
+pub_demo_2,facebook_reels,2026-12-02T00:00:00Z,950,700,10,0.4,0.3,50,3,2,4,1,"dòng một
+dòng hai ""trích dẫn"""
+pub_demo_3,instagram_reels,2026-12-02T00:00:00Z,640,480,8.1,0.41,0.22,12,0,1,2,1,Tiếng Việt có dấu

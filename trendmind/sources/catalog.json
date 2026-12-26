@@ -1,0 +1,162 @@
+[
+  {
+    "id": "hackernews",
+    "type": "api",
+    "name": "Hacker News API",
+    "url": "https://hacker-news.firebaseio.com/v0",
+    "tier": 2,
+    "enabled": true,
+    "verified": true,
+    "notes": "API công khai có tài liệu (Firebase)."
+  },
+  {
+    "id": "arxiv",
+    "type": "api",
+    "name": "arXiv API",
+    "url": "https://export.arxiv.org/api/query",
+    "tier": 1,
+    "enabled": true,
+    "verified": true,
+    "notes": "API Atom công khai có tài liệu; tối đa 1 yêu cầu/3 giây."
+  },
+  {
+    "id": "github",
+    "type": "api",
+    "name": "GitHub Search API",
+    "url": "https://api.github.com/search/repositories",
+    "tier": 2,
+    "enabled": true,
+    "verified": true,
+    "notes": "REST API có tài liệu; token GITHUB_TOKEN (tuỳ chọn) nâng giới hạn tốc độ."
+  },
+  {
+    "id": "feed-openai-news",
+    "type": "rss",
+    "name": "OpenAI News",
+    "url": "https://openai.com/news/rss.xml",
+    "tier": 1,
+    "enabled": false,
+    "verified": false,
+    "notes": "URL chưa xác minh — chạy source verify"
+  },
+  {
+    "id": "feed-google-blog-ai",
+    "type": "rss",
+    "name": "Google The Keyword - AI",
+    "url": "https://blog.google/technology/ai/rss/",
+    "tier": 1,
+    "enabled": false,
+    "verified": false,
+    "notes": "URL chưa xác minh — chạy source verify"
+  },
+  {
+    "id": "feed-huggingface-blog",
+    "type": "rss",
+    "name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "tier": 2,
+    "enabled": false,
+    "verified": false,
+    "notes": "URL chưa xác minh — chạy source verify"
+  },
+  {
+    "id": "feed-bair-blog",
+    "type": "rss",
+    "name": "Berkeley AI Research Blog",
+    "url": "https://bair.berkeley.edu/blog/feed.xml",
+    "tier": 2,
+    "enabled": false,
+    "verified": false,
+    "notes": "URL chưa xác minh — chạy source verify"
+  },
+  {
+    "id": "feed-simonwillison",
+    "type": "atom",
+    "name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/atom/everything/",
+    "tier": 2,
+    "enabled": false,
+    "verified": false,
+    "notes": "URL chưa xác minh — chạy source verify"
+  },
+  {
+    "id": "feed-import-ai",
+    "type": "rss",
+    "name": "Import AI (Substack)",
+    "url": "https://importai.substack.com/feed",
+    "tier": 3,
+    "enabled": false,
+    "verified": false,
+    "notes": "URL chưa xác minh — chạy source verify"
+  },
+  {
+    "id": "page-google-search-central",
+    "type": "manual-page",
+    "name": "Google Search Central Blog",
+    "url": "https://developers.google.com/search/blog",
+    "tier": 1,
+    "enabled": false,
+    "verified": false,
+    "notes": "Chưa có feed URL đã biết (ai-seo-geo): cần tìm feed RSS/Atom thật rồi thêm bằng source add; đây chỉ là trang chủ/tài liệu, không thu thập được."
+  },
+  {
+    "id": "page-anthropic-news",
+    "type": "manual-page",
+    "name": "Anthropic News",
+    "url": "https://www.anthropic.com/news",
+    "tier": 1,
+    "enabled": false,
+    "verified": false,
+    "notes": "Chưa có feed URL đã biết (ai-ecosystem / ai-agents): cần tìm feed RSS/Atom thật rồi thêm bằng source add; đây chỉ là trang chủ/tài liệu, không thu thập được."
+  },
+  {
+    "id": "page-x402",
+    "type": "manual-page",
+    "name": "x402 (giao thức thanh toán HTTP)",
+    "url": "https://www.x402.org/",
+    "tier": 1,
+    "enabled": false,
+    "verified": false,
+    "notes": "Chưa có feed URL đã biết (ai-wallet / agent-economy): cần tìm feed RSS/Atom thật rồi thêm bằng source add; đây chỉ là trang chủ/tài liệu, không thu thập được."
+  },
+  {
+    "id": "page-ap2",
+    "type": "manual-page",
+    "name": "Agent Payments Protocol (AP2)",
+    "url": "https://github.com/google-agentic-commerce/AP2",
+    "tier": 1,
+    "enabled": false,
+    "verified": false,
+    "notes": "Chưa có feed URL đã biết (ai-wallet / agent-economy): cần tìm feed RSS/Atom thật rồi thêm bằng source add; đây chỉ là trang chủ/tài liệu, không thu thập được."
+  },
+  {
+    "id": "page-stripe-blog",
+    "type": "manual-page",
+    "name": "Stripe Blog",
+    "url": "https://stripe.com/blog",
+    "tier": 2,
+    "enabled": false,
+    "verified": false,
+    "notes": "Chưa có feed URL đã biết (ai-business / agent-economy): cần tìm feed RSS/Atom thật rồi thêm bằng source add; đây chỉ là trang chủ/tài liệu, không thu thập được."
+  },
+  {
+    "id": "reddit",
+    "type": "api",
+    "name": "Reddit API",
+    "url": "https://www.reddit.com/dev/api/",
+    "tier": 3,
+    "enabled": false,
+    "verified": false,
+    "notes": "Cần credential và rà soát ToS/giá API trước khi bật; chưa có collector."
+  },
+  {
+    "id": "producthunt",
+    "type": "api",
+    "name": "Product Hunt API",
+    "url": "https://api.producthunt.com/v2/docs",
+    "tier": 3,
+    "enabled": false,
+    "verified": false,
+    "notes": "Cần credential và rà soát ToS trước khi bật; chưa có collector."
+  }
+]

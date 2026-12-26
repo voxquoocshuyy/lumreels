@@ -323,6 +323,20 @@ Trước khi bấm Dựng, form hiện video sẽ tốn bao nhiêu và mất bao
 
 Video dài được render theo đoạn, chia theo các cảnh AI đã viết. Đoạn nào hỏng thì nút **Làm tiếp** chỉ render lại đoạn đó và các đoạn sau, giữ đoạn đã xong, không gọi lại AI (CLI `node cli.mjs resume <jobId>`, MCP `resume_job`).
 
+## TRENDMIND (nghiên cứu xu hướng AI → kịch bản video ngắn)
+
+Công cụ thứ hai trong repo, nằm ở `trendmind/`: thu thập nguồn AI công khai, nghiên cứu chủ đề có bằng chứng, chấm điểm xu hướng và soạn kịch bản video ngắn tiếng Việt. Kịch bản phải có người duyệt mới export được sang LumReels, và export chỉ tạo một job LumReels chế độ `manual` (không render, không đăng). **Không có tự đăng bài**: bạn tự đăng rồi ghi nhận lại. Dữ liệu là file thường (JSON / JSONL / Markdown), không database; server chỉ bind `127.0.0.1`.
+
+```bash
+source ~/.nvm/nvm.sh && nvm use 22      # Node >= 22
+npm install
+npm run tm -- seed --real               # báo cáo/kịch bản MẪU dựng từ nguồn thật (SAMPLE, chưa được người duyệt)
+# hoặc: npm run tm -- seed              # dữ liệu giữ chỗ gắn nhãn DEMO
+npm run tm -- serve                     # giao diện tại http://127.0.0.1:4500
+```
+
+Tài liệu: [kiến trúc](docs/trendmind/architecture.md) · [nguồn dữ liệu](docs/trendmind/sources.md) · [chi phí (chưa có số đo thực tế)](docs/trendmind/cost.md) · [tự động hoá (cron/launchd)](docs/trendmind/automation.md) · [giới hạn và roadmap](docs/trendmind/limitations.md).
+
 ## Tài liệu
 
 | | |

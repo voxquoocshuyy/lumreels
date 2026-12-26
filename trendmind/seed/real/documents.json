@@ -1,0 +1,475 @@
+[
+  {
+    "id": "doc_real_aiindex26",
+    "sourceId": "manual",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "canonicalUrl": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "title": "The 2026 AI Index Report",
+    "publisher": "Stanford HAI",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:16.705Z",
+    "contentHash": "6e14fb9f5c29b07289b0760c145459eeaabbc59a4101ef947fe3d300653c4f56",
+    "excerpt": "Industry produced over 90% of notable frontier models in 2025, and several of those models now meet or exceed human baselines on PhD-level science questions, multimodal reasoning, and competition mathematics. On a key coding benchmark—SWE-bench Verified—performance rose from 60% to near 100% in a single year. Organizational adoption reached 88%, and 4 in 5 university students now use generative AI.",
+    "topicIds": [
+      "topic_real_eco",
+      "topic_real_biz"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_epoch",
+    "sourceId": "manual",
+    "url": "https://epoch.ai/trends",
+    "canonicalUrl": "https://epoch.ai/trends",
+    "title": "Trends in AI",
+    "publisher": "Epoch AI",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:34.361Z",
+    "contentHash": "b64ff78f9de6531e95a3dcca3446c4a87e19cd1950442d7553641bd2f89531d1",
+    "excerpt": "What drives AI progress? The story is dominated by scale. Training AI systems with more compute, power and data has consistently led to better performance. Since 2020, the compute used to train frontier language models has increased 5× per year.",
+    "topicIds": [
+      "topic_real_eco"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_dsr1",
+    "sourceId": "manual",
+    "url": "https://arxiv.org/abs/2501.12948",
+    "canonicalUrl": "https://arxiv.org/abs/2501.12948",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "publisher": "arXiv (DeepSeek-AI)",
+    "publishedAt": "2025-01-22T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:07.923Z",
+    "contentHash": "db83aba787f25d8f582bce1c6226220dfd8f423c1cb961c64704cc17737edcd7",
+    "excerpt": "Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories. The proposed RL framework facilitates the emergent development of advanced reasoning patterns, such as self-reflection, verification, and dynamic strategy adaptation.",
+    "topicIds": [
+      "topic_real_eco"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_llama3",
+    "sourceId": "manual",
+    "url": "https://arxiv.org/abs/2407.21783",
+    "canonicalUrl": "https://arxiv.org/abs/2407.21783",
+    "title": "The Llama 3 Herd of Models",
+    "publisher": "arXiv (Meta)",
+    "publishedAt": "2024-07-31T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:05.677Z",
+    "contentHash": "25a20084a3a21cf79c23f924f2c5a30b55ce0121a84eaf313c3876058b560ff1",
+    "excerpt": "Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models such as GPT-4 on a plethora of tasks.",
+    "topicIds": [
+      "topic_real_eco"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_mcpintro",
+    "sourceId": "manual",
+    "url": "https://www.anthropic.com/news/model-context-protocol",
+    "canonicalUrl": "https://anthropic.com/news/model-context-protocol",
+    "title": "Introducing the Model Context Protocol",
+    "publisher": "Anthropic",
+    "publishedAt": "2024-11-25T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:01.472Z",
+    "contentHash": "89bccc1196632015399ee19bd152f096170a7a825134849f7fee588a70807adb",
+    "excerpt": "The Model Context Protocol is an open standard that enables developers to build secure, two-way connections between their data sources and AI-powered tools. The architecture is straightforward: developers can either expose their data through MCP servers or build AI applications (MCP clients) that connect to these servers.",
+    "topicIds": [
+      "topic_real_eco",
+      "topic_real_agt"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_googleai",
+    "sourceId": "manual",
+    "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "canonicalUrl": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "title": "Google's Guide to Optimizing for Generative AI Features on Google Search",
+    "publisher": "Google Search Central",
+    "publishedAt": null,
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "retrievedAt": "2026-12-12T08:15:08.109Z",
+    "contentHash": "7e18563c476e1633b6b8e5a0a97f57d03c4789c71be2050852c93233e7ca8325",
+    "excerpt": "\"AEO\" stands for \"answer engine optimization\" and \"GEO\" for \"generative engine optimization\". These are both terms you may see used to describe work specifically focused on improving visibility in AI search experiences. From Google Search's perspective, optimizing for generative AI search is optimizing for the search experience, and thus still SEO. If you're considering third-party \"AEO\" or \"GEO\" advice or services, review our guidance on evaluating third-party SEO advice.",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_geopaper",
+    "sourceId": "manual",
+    "url": "https://arxiv.org/abs/2311.09735",
+    "canonicalUrl": "https://arxiv.org/abs/2311.09735",
+    "title": "GEO: Generative Engine Optimization",
+    "publisher": "arXiv (Aggarwal et al.; KDD 2024)",
+    "publishedAt": "2023-11-16T00:00:00.000Z",
+    "updatedAt": "2024-06-28T00:00:00.000Z",
+    "retrievedAt": "2026-12-12T08:15:23.431Z",
+    "contentHash": "8652804d0a9af7e6a05b157acd279159ce78e5438f931389f4e8577b9b7189d5",
+    "excerpt": "Through rigorous evaluation, we demonstrate that GEO can boost visibility by up to $40\\%$ in generative engine responses. Moreover, we show the efficacy of these strategies varies across domains, underscoring the need for domain-specific optimization methods.",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_openaibots",
+    "sourceId": "manual",
+    "url": "https://developers.openai.com/api/docs/bots",
+    "canonicalUrl": "https://developers.openai.com/api/docs/bots",
+    "title": "Overview of OpenAI Crawlers",
+    "publisher": "OpenAI",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:26.111Z",
+    "contentHash": "33864d30a45aae7067f56821dba89b28a4e25816bbc2390ca24e6a5095c1814a",
+    "excerpt": "OAI-SearchBot is for search. OAI-SearchBot is used to surface websites in search results in ChatGPT’s search features. Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers, though can still appear as navigational links.",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_pplxbots",
+    "sourceId": "manual",
+    "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+    "canonicalUrl": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+    "title": "Perplexity Crawlers",
+    "publisher": "Perplexity",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:29.276Z",
+    "contentHash": "29e21eb0ee1e86eb2c0dde228111901200816e9ffa6190f0845d8a419426dbf8",
+    "excerpt": "PerplexityBot is designed to surface and link websites in search results on Perplexity. It is not used to crawl content for AI foundation models.",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_googlecrawl",
+    "sourceId": "manual",
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+    "canonicalUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+    "title": "Google's common crawlers and user agents",
+    "publisher": "Google Crawling Infrastructure",
+    "publishedAt": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "retrievedAt": "2026-12-12T08:16:46.891Z",
+    "contentHash": "c586b105368324107f1f173ca327a8c9ea1dee629903399f05e2ab03877d56cf",
+    "excerpt": "Google-Extended doesn't have a separate HTTP request user agent string. Crawling is done with existing Google user agent strings; the robots.txt user-agent token is used in a control capacity.",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_baa",
+    "sourceId": "manual",
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "canonicalUrl": "https://anthropic.com/research/building-effective-agents",
+    "title": "Building effective AI agents",
+    "publisher": "Anthropic",
+    "publishedAt": "2024-12-19T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:04.389Z",
+    "contentHash": "f58145268e2d88096f8423fcf270050817788afdb764c25b38bc8cdd43f1ca50",
+    "excerpt": "When building applications with LLMs, we recommend finding the simplest solution possible, and only increasing complexity when needed. This might mean not building agentic systems at all. Agentic systems often trade latency and cost for better task performance, and you should consider when this tradeoff makes sense.",
+    "topicIds": [
+      "topic_real_agt"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_mcpspec",
+    "sourceId": "manual",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+    "canonicalUrl": "https://modelcontextprotocol.io/specification/2026-07-28",
+    "title": "Specification - Model Context Protocol (version 2026-07-28)",
+    "publisher": "Model Context Protocol",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:37.218Z",
+    "contentHash": "a8fc816e978a928d826460da89a6d3b1546b54ba0895a5687f6e6568b6c6f0d3",
+    "excerpt": "Tools represent arbitrary code execution and must be treated with appropriate caution. In particular, descriptions of tool behavior such as annotations should be considered untrusted, unless obtained from a trusted server. Hosts must obtain explicit user consent before invoking any tool Users should understand what each tool does before authorizing its use Implementation Guidelines While MCP itself cannot enforce these security principles at the protocol level, implementors SHOULD:",
+    "topicIds": [
+      "topic_real_agt"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_a2a",
+    "sourceId": "manual",
+    "url": "https://github.com/a2aproject/A2A",
+    "canonicalUrl": "https://github.com/a2aproject/A2A",
+    "title": "a2aproject/A2A: Agent2Agent (A2A) protocol (README)",
+    "publisher": "GitHub (a2aproject)",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:32.314Z",
+    "contentHash": "6a542ad66ecc9e5d24774c92128821575726479d3b10304ec9db9e06971860bd",
+    "excerpt": "Preserve Opacity: Allow agents to collaborate without needing to share internal memory, proprietary logic, or specific tool implementations, enhancing security and protecting intellectual property. Key Features Standardized Communication: JSON-RPC 2.0 over HTTP(S). Agent Discovery: Via \"Agent Cards\" detailing capabilities and connection info.",
+    "topicIds": [
+      "topic_real_agt",
+      "topic_real_eco2"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_react",
+    "sourceId": "manual",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "canonicalUrl": "https://arxiv.org/abs/2210.03629",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "publisher": "arXiv (Yao et al.; ICLR 2023)",
+    "publishedAt": "2022-10-06T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:15:34.606Z",
+    "contentHash": "ac717bb5747be37a368a7fa08187a7370b4d646a0a5452e44450113e01008f07",
+    "excerpt": "we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information.",
+    "topicIds": [
+      "topic_real_agt"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_x402gh",
+    "sourceId": "manual",
+    "url": "https://github.com/coinbase/x402",
+    "canonicalUrl": "https://github.com/coinbase/x402",
+    "title": "coinbase/x402: A payments protocol for the internet. Built on HTTP. (README)",
+    "publisher": "GitHub (Coinbase / x402 Foundation)",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:58.950Z",
+    "contentHash": "9bb77cbd3d9a617fdee2931233d9c20f566809ee152564adc12cc8a66fadd469",
+    "excerpt": "x402 is an open standard for internet native payments. It aims to support all networks (both crypto & fiat) and forms of value (stablecoins, tokens, fiat).",
+    "topicIds": [
+      "topic_real_wal"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_cdpx402",
+    "sourceId": "manual",
+    "url": "https://docs.cdp.coinbase.com/x402/welcome",
+    "canonicalUrl": "https://docs.cdp.coinbase.com/x402/welcome",
+    "title": "x402 Overview - Coinbase Developer Documentation",
+    "publisher": "Coinbase Developer Platform",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:18:21.935Z",
+    "contentHash": "52871255b6048816adeab03f0a12b6b77d3a8d703492623403a72853ea2bfd0c",
+    "excerpt": "With CDP, you can build x402 products without building crypto infrastructure. The CDP Facilitator verifies and settles payments. Sellers receive at any address they control — including CDP custodial wallets, Coinbase Business, Prime, or a self-custody wallet — and buyers can pay from a CDP wallet or another signer. CDP has processed more than 100 million x402 payments across Base and Solana.",
+    "topicIds": [
+      "topic_real_wal",
+      "topic_real_eco2"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_ap2",
+    "sourceId": "manual",
+    "url": "https://ap2-protocol.org/",
+    "canonicalUrl": "https://ap2-protocol.org/",
+    "title": "AP2 - Agent Payments Protocol Documentation",
+    "publisher": "Google (AP2 project)",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:17:23.713Z",
+    "contentHash": "42cc1410c38687252edaeef201edab7cf33cc5cd304bc44f19367078aebb4291",
+    "excerpt": "This ambiguity creates a crisis of trust that could significantly limit adoption. Without a common protocol, we risk a fragmented ecosystem of proprietary payment solutions, which would be confusing for users, expensive for merchants, and difficult for financial institutions to manage. AP2 aims to create a common language for any compliant agent to transact securely with any compliant merchant globally.",
+    "topicIds": [
+      "topic_real_wal",
+      "topic_real_eco2"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_acp",
+    "sourceId": "manual",
+    "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
+    "canonicalUrl": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
+    "title": "Agentic Commerce Protocol (ACP) (README)",
+    "publisher": "GitHub (OpenAI / Stripe)",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:17:04.569Z",
+    "contentHash": "6be5f673dc634594d4d780424eee07b5ed74d11de15a48755d4277f4c6d82f33",
+    "excerpt": "The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connecting buyers, their AI agents, and businesses to complete purchases seamlessly. The specification is currently maintained by OpenAI and Stripe.",
+    "topicIds": [
+      "topic_real_wal"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_stripe",
+    "sourceId": "manual",
+    "url": "https://docs.stripe.com/agentic-commerce",
+    "canonicalUrl": "https://docs.stripe.com/agentic-commerce",
+    "title": "Agentic commerce | Stripe Documentation",
+    "publisher": "Stripe",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:17:07.948Z",
+    "contentHash": "2449d49a86909235793254e9c5fc9f4ca3de4f37311a63c9316b52ed931013c4",
+    "excerpt": "Agentic commerce lets AI agents transact for the people they serve. Buyers can browse products, get recommendations, and complete purchases without leaving the conversation. Agents can pay with a customer-controlled wallet and retrieve financial insights from the accounts customers choose to share.",
+    "topicIds": [
+      "topic_real_wal"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_x402org",
+    "sourceId": "manual",
+    "url": "https://x402.org/",
+    "canonicalUrl": "https://x402.org/",
+    "title": "x402",
+    "publisher": "x402 Foundation",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:56.035Z",
+    "contentHash": "8eaed20e66d93be327ef0811dc33b009838a7b3302dafcc2563fa0130c8dac14",
+    "excerpt": "x402 is an open, neutral standard for internet-native payments. It absolves the Internet’s original sin by natively making payments possible between clients and servers, creating win-win economies that empower agentic payments at scale. x402 exists to build a more free and fair internet.",
+    "topicIds": [
+      "topic_real_eco2"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_visa",
+    "sourceId": "manual",
+    "url": "https://www.visa.com/en-us/solutions/intelligent-commerce",
+    "canonicalUrl": "https://visa.com/en-us/solutions/intelligent-commerce",
+    "title": "Enabling AI agents to buy securely and seamlessly | Visa",
+    "publisher": "Visa",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:17:11.058Z",
+    "contentHash": "d23a2b75406397e5160d2af1d0c5759cb7805d6fb46c275dfd65dec6db8c1cf1",
+    "excerpt": "As agentic commerce unfolds, the industry faces growing confusion, with unclear rules, fragmented approaches and no obvious place to begin.",
+    "topicIds": [
+      "topic_real_eco2"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_bcg",
+    "sourceId": "manual",
+    "url": "https://stripe.com/sessions/2026/the-agentic-shift-new",
+    "canonicalUrl": "https://stripe.com/sessions/2026/the-agentic-shift-new",
+    "title": "The agentic shift: New research from BCG (Stripe Sessions 2026, bản chép lời phiên trình bày)",
+    "publisher": "Stripe Sessions (trình bày của BCG)",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:20:00.529Z",
+    "contentHash": "318e070b25f0e893a42aaa9b135b582cf02aea12a0ce3f6eee4ea65b2c1eaecc",
+    "excerpt": "Based on our consumer research, we estimate that 55% of all US ecommerce could be agent-assisted, and 18% will actually be autonomous agents in the future.",
+    "topicIds": [
+      "topic_real_eco2"
+    ],
+    "sourceTier": "secondary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_aiindex25",
+    "sourceId": "manual",
+    "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+    "canonicalUrl": "https://hai.stanford.edu/ai-index/2025-ai-index-report",
+    "title": "The 2025 AI Index Report",
+    "publisher": "Stanford HAI",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:16:10.279Z",
+    "contentHash": "1f9bbb39fad1eb0cf911db346ad911408897a86a95c0555481792e96f5f01c09",
+    "excerpt": "AI business usage is also accelerating: 78% of organizations reported using AI in 2024, up from 55% the year before.",
+    "topicIds": [
+      "topic_real_biz"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_eurostat",
+    "sourceId": "manual",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
+    "canonicalUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
+    "title": "Use of artificial intelligence in enterprises - Statistics Explained",
+    "publisher": "Eurostat",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:19:08.266Z",
+    "contentHash": "c8a267d8df51a2cda0a62703b979a198abddfac9235d01235135776229bb6fc6",
+    "excerpt": "In 2025, 19.95% of enterprises in the EU, with 10 or more employees and self-employed persons, used at least one of the following AI: technologies analysing written language (text mining) technologies converting spoken language into a machine-readable format (speech recognition)",
+    "topicIds": [
+      "topic_real_biz"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_econindex",
+    "sourceId": "manual",
+    "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+    "canonicalUrl": "https://anthropic.com/research/anthropic-economic-index-january-2026-report",
+    "title": "Economic Index report: Economic primitives",
+    "publisher": "Anthropic",
+    "publishedAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:18:51.412Z",
+    "contentHash": "44084755cb59644de03f81e2aae195b0c6ea5027f3464d1360d94045c60aeb72",
+    "excerpt": "In our previous report we noted that automated use had risen to exceed augmented use on Claude.ai, perhaps capturing both improving capabilities and greater familiarity among users with LLMs. Data from November 2025 points to a broad-based shift back toward augmented use on Claude.ai: The share of conversations classified as augmented jumped 5pp to 52% and the share deemed automated fell 4pp to 45%.",
+    "topicIds": [
+      "topic_real_biz"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_vnlaw",
+    "sourceId": "manual",
+    "url": "https://en.baochinhphu.vn/first-ever-law-on-artificial-intelligence-approved-111251211093619398.htm",
+    "canonicalUrl": "https://en.baochinhphu.vn/first-ever-law-on-artificial-intelligence-approved-111251211093619398.htm",
+    "title": "First-ever Law on Artificial Intelligence approved",
+    "publisher": "Vietnam Government News (baochinhphu.vn)",
+    "publishedAt": "2025-12-11T00:00:00.000Z",
+    "updatedAt": null,
+    "retrievedAt": "2026-12-12T08:19:14.264Z",
+    "contentHash": "0f1c357787068a218d589fa76484aabfb15ca18b32004f6ab763273a5463b022",
+    "excerpt": "The State will invest in building a national AI computing center and a controlled open-data system, which are expected to reduce computing costs, remove market entry barriers, and foster a more competitive and transparent AI ecosystem. The law regulates AI development, such as establishing the national AI development fund, implementing an AI Voucher mechanism to support businesses in adopting AI, and setting up a controlled experimental sandbox for sensitive AI solutions.",
+    "topicIds": [
+      "topic_real_biz"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  }
+]

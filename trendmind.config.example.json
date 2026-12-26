@@ -1,0 +1,24 @@
+{
+  "port": 4500,
+  "llm": { "provider": "claude-cli" },
+  "scoring": {
+    "version": "1",
+    "weights": { "momentum": 0.25, "growth": 0.2, "business": 0.2, "viral": 0.15, "differentiation": 0.1, "credibility": 0.1 },
+    "buckets": {
+      "trendingNow": { "momentumMin": 70 },
+      "emerging": { "momentumMin": 40, "growthMin": 65 },
+      "longTerm": { "growthMin": 65, "businessMin": 65, "momentumMax": 50 }
+    }
+  },
+  "minSample": 5,
+  "timezoneOffsetMinutes": 0,
+  "automation": { "researchMaxTopicsPerRun": 5, "retryMinutes": 15 },
+  "schedules": {
+    "collect-daily": { "cron": "0 6 * * *", "enabled": false },
+    "report-daily": { "cron": "30 6 * * *", "enabled": false },
+    "research-weekly": { "cron": "0 7 * * 1", "enabled": false },
+    "ideas": { "cron": "0 8 * * 1", "enabled": false },
+    "refresh": { "cron": "0 5 * * *", "enabled": false },
+    "performance-report": { "cron": "0 9 * * 1", "enabled": false }
+  }
+}

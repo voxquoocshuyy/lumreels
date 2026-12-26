@@ -1,0 +1,80 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "idea_real_ai-radar",
+    "topicId": "topic_real_seo",
+    "series": "ai-radar",
+    "audience": "Người làm nội dung, marketing và chủ website muốn được công cụ trả lời AI nhắc tới",
+    "problem": "Không rõ GEO là môn mới hay chỉ là SEO, và nên tin nguồn nào",
+    "title": "GEO có phải môn mới, hay vẫn chỉ là SEO?",
+    "angle": "Đặt cạnh nhau lời Google, kết quả một bài báo học thuật và tài liệu crawler, nói rõ cái gì đã đo được và cái gì chưa",
+    "claimIds": [
+      "clm_real_seo_01",
+      "clm_real_seo_02",
+      "clm_real_seo_04",
+      "clm_real_seo_06",
+      "clm_real_seo_10"
+    ],
+    "status": "scripted",
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  },
+  {
+    "schemaVersion": 1,
+    "id": "idea_real_ai-business-shift",
+    "topicId": "topic_real_biz",
+    "series": "ai-business-shift",
+    "audience": "Chủ doanh nghiệp và người ra quyết định cần đọc đúng các con số áp dụng AI",
+    "problem": "Các báo cáo đưa số liệu rất khác nhau và dễ bị trích sai",
+    "title": "88% hay 19.95%: doanh nghiệp đã dùng AI chưa?",
+    "angle": "Giải thích vì sao hai con số có thể không so sánh trực tiếp được, rồi chỉ ra công cụ hỗ trợ trong Luật AI của Việt Nam theo mô tả của Cổng thông tin Chính phủ",
+    "claimIds": [
+      "clm_real_biz_01",
+      "clm_real_biz_02",
+      "clm_real_biz_03",
+      "clm_real_biz_08",
+      "clm_real_biz_06"
+    ],
+    "status": "scripted",
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  },
+  {
+    "schemaVersion": 1,
+    "id": "idea_real_agent-economy",
+    "topicId": "topic_real_eco2",
+    "series": "agent-economy",
+    "audience": "Người quan tâm thanh toán và thương mại cho AI agent, muốn phân biệt dữ kiện với kỳ vọng",
+    "problem": "Dễ nhầm các thông báo giao thức và số liệu tự công bố với một thị trường đã được chứng minh",
+    "title": "Agent mua hàng thay bạn: dữ kiện nào, giả thuyết nào?",
+    "angle": "Nêu những gì có tài liệu, chỉ ra con số tự công bố và phát biểu của chính Visa về sự \"nhầm lẫn\", rồi gắn nhãn giả thuyết",
+    "claimIds": [
+      "clm_real_eco2_03",
+      "clm_real_eco2_06",
+      "clm_real_eco2_08",
+      "clm_real_eco2_10"
+    ],
+    "status": "scripted",
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  },
+  {
+    "schemaVersion": 1,
+    "id": "idea_real_build-with-ai",
+    "topicId": "topic_real_agt",
+    "series": "build-with-ai",
+    "audience": "Lập trình viên và người làm sản phẩm bắt đầu xây agent",
+    "problem": "Dễ xây agent quá phức tạp và bỏ qua kiểm soát an toàn",
+    "title": "3 điều tài liệu gốc khuyên khi xây AI agent",
+    "angle": "Rút ba điều từ blog của Anthropic và đặc tả MCP: giữ đơn giản, xin xác nhận trước khi gọi tool, coi mô tả tool là không đáng tin",
+    "claimIds": [
+      "clm_real_agt_01",
+      "clm_real_agt_03",
+      "clm_real_agt_04",
+      "clm_real_agt_10"
+    ],
+    "status": "scripted",
+    "createdAt": "2026-12-12T08:37:00.462Z",
+    "sample": true
+  }
+]

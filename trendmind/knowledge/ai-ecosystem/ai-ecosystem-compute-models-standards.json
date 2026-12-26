@@ -1,0 +1,27 @@
+{
+  "topicId": "topic_real_eco",
+  "category": "ai-ecosystem",
+  "slug": "ai-ecosystem-compute-models-standards",
+  "title": "Hệ sinh thái AI cuối 2026: ai làm ra mô hình, compute tăng nhanh và chuẩn mở MCP",
+  "lastUpdated": "2026-12-12T08:36:30.979Z",
+  "claimIds": [
+    "clm_real_eco_01",
+    "clm_real_eco_02",
+    "clm_real_eco_03",
+    "clm_real_eco_04",
+    "clm_real_eco_05",
+    "clm_real_eco_06",
+    "clm_real_eco_07",
+    "clm_real_eco_08",
+    "clm_real_eco_09",
+    "clm_real_eco_10"
+  ],
+  "documentIds": [
+    "doc_real_aiindex26",
+    "doc_real_epoch",
+    "doc_real_dsr1",
+    "doc_real_llama3",
+    "doc_real_mcpintro"
+  ],
+  "schemaVersion": 1
+}

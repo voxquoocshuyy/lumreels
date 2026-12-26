@@ -1,0 +1,28 @@
+{
+  "topicId": "topic_real_agt",
+  "category": "ai-agents",
+  "slug": "ai-agents-patterns-and-protocols",
+  "title": "AI agents: khuyến nghị xây dựng, giao thức MCP/A2A và các giới hạn đã được nêu",
+  "lastUpdated": "2026-12-12T08:36:30.979Z",
+  "claimIds": [
+    "clm_real_agt_01",
+    "clm_real_agt_02",
+    "clm_real_agt_03",
+    "clm_real_agt_04",
+    "clm_real_agt_05",
+    "clm_real_agt_06",
+    "clm_real_agt_07",
+    "clm_real_agt_08",
+    "clm_real_agt_09",
+    "clm_real_agt_10",
+    "clm_real_agt_11"
+  ],
+  "documentIds": [
+    "doc_real_baa",
+    "doc_real_mcpspec",
+    "doc_real_a2a",
+    "doc_real_mcpintro",
+    "doc_real_react"
+  ],
+  "schemaVersion": 1
+}

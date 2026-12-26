@@ -1,0 +1,9 @@
+{
+  "_fixture": "FIXTURE tự viết cho test, nội dung giả, không phải dữ liệu thật",
+  "total_count": 3,
+  "items": [
+    {"full_name": "fixture-org/agent-kit", "html_url": "https://github.com/fixture-org/agent-kit", "description": "Fixture repo description", "created_at": "2026-01-05T08:00:00Z", "pushed_at": "2026-12-11T07:00:00Z", "stargazers_count": 4200, "forks_count": 310, "owner": {"login": "fixture-org"}},
+    {"full_name": "fixture-user/no-desc", "html_url": "https://github.com/fixture-user/no-desc", "description": null, "created_at": "2026-06-01T00:00:00Z", "pushed_at": "2026-12-01T00:00:00Z", "stargazers_count": 900, "forks_count": 20, "owner": {"login": "fixture-user"}},
+    {"full_name": "broken/missing-url", "description": "no html_url", "stargazers_count": 1}
+  ]
+}

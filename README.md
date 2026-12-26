@@ -327,6 +327,20 @@ Before you hit Build, the form shows what the video will cost and how long it ta
 
 Longer videos render in parts, split on the scenes the AI wrote. If a part fails, **Resume** re-renders only that part and the ones after it, keeps the finished parts and never calls the AI again (CLI `node cli.mjs resume <jobId>`, MCP `resume_job`).
 
+## TRENDMIND (AI trend research → short-video scripts)
+
+A second tool in this repo, under `trendmind/`: it collects public AI sources, researches topics with evidence, scores trends, and drafts Vietnamese short-video scripts. A person must approve a script before it can be exported to LumReels, and export only creates one `manual` LumReels job (no render, no posting). **There is no auto-publishing**: you post by hand and record the post afterwards. Data is plain files (JSON / JSONL / Markdown), no database; the server binds `127.0.0.1` only.
+
+```bash
+source ~/.nvm/nvm.sh && nvm use 22      # Node >= 22
+npm install
+npm run tm -- seed --real               # sample reports/scripts built from real sources (SAMPLE, not yet human-approved)
+# or: npm run tm -- seed                # labeled DEMO placeholder data
+npm run tm -- serve                     # UI at http://127.0.0.1:4500
+```
+
+Docs (Vietnamese): [architecture](docs/trendmind/architecture.md) · [sources](docs/trendmind/sources.md) · [cost (no measured numbers yet)](docs/trendmind/cost.md) · [automation (cron/launchd)](docs/trendmind/automation.md) · [limitations & roadmap](docs/trendmind/limitations.md).
+
 ## Docs
 
 The detailed docs are in Vietnamese for now. Machine translation handles them well, and the code and CLI flags are self-explanatory.

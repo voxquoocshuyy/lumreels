@@ -1,0 +1,39 @@
+{
+  "_comment": "FIXTURE cho test analyze (không phải dữ liệu thật). Giá trị bestDuration tính tay trong performance.test.mjs: nhóm 30s completion TB 0.5; 45s 0.75; 60s 0.4 (p7 null bị bỏ qua) => 45.",
+  "topics": [
+    { "id": "t1", "category": "ai-agents", "slug": "t1", "title": "Chủ đề một", "status": "approved" },
+    { "id": "t2", "category": "ai-agents", "slug": "t2", "title": "Chủ đề hai", "status": "approved" },
+    { "id": "t3", "category": "ai-agents", "slug": "t3", "title": "Chủ đề ba", "status": "approved" }
+  ],
+  "ideas": [
+    { "id": "i1", "angle": "Góc A" }, { "id": "i2", "angle": "Góc B" }, { "id": "i3", "angle": "Góc C" }
+  ],
+  "scripts": [
+    { "id": "s1", "topicId": "t1", "ideaId": "i1", "series": "ai-radar", "hook3s": "Hook s1" },
+    { "id": "s2", "topicId": "t1", "ideaId": "i2", "series": "ai-radar", "hook3s": "Hook s2" },
+    { "id": "s3", "topicId": "t2", "ideaId": "i3", "series": "build-with-ai", "hook3s": "Hook s3" },
+    { "id": "s4", "topicId": "t2", "ideaId": "i3", "series": "build-with-ai", "hook3s": "Hook s4" },
+    { "id": "s5", "topicId": "t1", "ideaId": "i1", "series": "ai-radar", "hook3s": "Hook s5" },
+    { "id": "s6", "topicId": "t3", "ideaId": "i2", "series": "agent-economy", "hook3s": "Hook s6" },
+    { "id": "s7", "topicId": "t3", "ideaId": "i1", "series": "agent-economy", "hook3s": "Hook s7" }
+  ],
+  "publications": [
+    { "id": "p1", "scriptId": "s1", "platform": "youtube_shorts", "durationS": 30 },
+    { "id": "p2", "scriptId": "s2", "platform": "youtube_shorts", "durationS": 30 },
+    { "id": "p3", "scriptId": "s3", "platform": "youtube_shorts", "durationS": 45 },
+    { "id": "p4", "scriptId": "s4", "platform": "youtube_shorts", "durationS": 45 },
+    { "id": "p5", "scriptId": "s5", "platform": "facebook_reels", "durationS": 60 },
+    { "id": "p6", "scriptId": "s6", "platform": "instagram_reels", "durationS": 60 },
+    { "id": "p7", "scriptId": "s7", "platform": "youtube_shorts", "durationS": 60 }
+  ],
+  "metrics": [
+    { "publicationId": "p1", "platform": "youtube_shorts", "capturedAt": "2026-12-01T00:00:00.000Z", "views": 10, "retention": 0.9, "completionRate": 0.9 },
+    { "publicationId": "p1", "platform": "youtube_shorts", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 1000, "retention": 0.5, "completionRate": 0.4 },
+    { "publicationId": "p2", "platform": "youtube_shorts", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 2000, "retention": 0.6, "completionRate": 0.6 },
+    { "publicationId": "p3", "platform": "youtube_shorts", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 3000, "retention": 0.55, "completionRate": 0.7 },
+    { "publicationId": "p4", "platform": "youtube_shorts", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 4000, "retention": 0.65, "completionRate": 0.8 },
+    { "publicationId": "p5", "platform": "facebook_reels", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 1500, "retention": 0.4, "completionRate": 0.5 },
+    { "publicationId": "p6", "platform": "instagram_reels", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 700, "retention": 0.3, "completionRate": 0.3 },
+    { "publicationId": "p7", "platform": "youtube_shorts", "capturedAt": "2026-12-05T00:00:00.000Z", "views": 500, "retention": null, "completionRate": null }
+  ]
+}
