@@ -34,7 +34,8 @@ site/deploy.sh
 site/publish.sh
 
 # cấu hình máy/agent
-.claude/
+.claude/*
+!.claude/skills/
 
 # python
 __pycache__/
@@ -62,3 +63,10 @@ trendmind.config.json
 
 # TRENDMIND: báo cáo sinh tự động (giống data/)
 trendmind/knowledge/reports/
+
+# thông tin riêng của kênh và chủ kênh: chỉ ở trên máy, không đưa lên repo công khai
+docs/trendmind/kenh/
+docs/trendmind/videos/so-*.csv
+memory/channel.md
+memory/user-preferences.md
+.idea/
