@@ -6,7 +6,7 @@ Các nhà cung cấp công cụ tìm kiếm/trả lời AI công bố gì về c
 
 ## Executive summary
 
-Hai góc nhìn cùng tồn tại: Google nói tối ưu cho tìm kiếm AI vẫn là SEO, trong khi nghiên cứu GEO xem đây là bài toán tối ưu riêng và đo được trên benchmark. OpenAI, Perplexity và Google đều công bố crawler với mục đích khác nhau. Chưa có nguồn nào trong bộ này đo hiệu quả trên sản phẩm thật.
+Hai góc nhìn cùng tồn tại: Google nói tối ưu cho tìm kiếm AI vẫn là SEO, trong khi nghiên cứu GEO xem đây là bài toán tối ưu riêng và đo được trên benchmark. OpenAI, Perplexity và Google đều công bố crawler với mục đích khác nhau. Bài báo GEO có thử thêm trên Perplexity, nhưng ở quy mô nhỏ.
 
 ## Background and context
 
@@ -14,8 +14,10 @@ Công cụ trả lời AI tổng hợp thông tin từ nhiều nguồn web nên 
 
 ## Verified developments
 
-- [INDEPENDENT RESEARCH / Nghiên cứu độc lập] Bài báo GEO (Aggarwal và cộng sự, KDD 2024) báo cáo các chiến lược GEO có thể tăng mức hiển thị trong câu trả lời của generative engine tới 40% trên benchmark GEO-bench do chính nhóm tác giả xây dựng; chưa có kiểm chứng trên sản phẩm thực. [2] (độ tin cậy: medium)
+- [INDEPENDENT RESEARCH / Nghiên cứu độc lập] Bài báo GEO (Aggarwal và cộng sự, KDD 2024) báo cáo các chiến lược GEO có thể tăng mức hiển thị trong câu trả lời của generative engine tới 40% trên benchmark GEO-bench do chính nhóm tác giả xây dựng. [2] (độ tin cậy: medium)
 - [INDEPENDENT RESEARCH / Nghiên cứu độc lập] Cũng bài báo GEO cho biết hiệu quả của các chiến lược này khác nhau theo lĩnh vực, nên cần phương pháp tối ưu riêng cho từng lĩnh vực. [2] (độ tin cậy: medium)
+- [INDEPENDENT RESEARCH / Nghiên cứu độc lập] Trong bài báo GEO, ba cách tốt nhất (thêm nguồn, thêm trích dẫn, thêm số liệu) tăng tương đối 30-40% trên thước đo Position-Adjusted Word Count của GEO-bench; nhồi từ khóa không hiệu quả. [7] (độ tin cậy: medium)
+- [INDEPENDENT RESEARCH / Nghiên cứu độc lập] Nhóm tác giả bài báo GEO có thử thêm trên Perplexity.ai, một sản phẩm thật, nhưng chỉ với 200 mẫu. [7] (độ tin cậy: medium)
 
 ## Technologies and protocols
 
@@ -25,6 +27,7 @@ Công cụ trả lời AI tổng hợp thông tin từ nhiều nguồn web nên 
 - [COMPANY ANNOUNCEMENT / Công bố của công ty] Perplexity cho biết PerplexityBot dùng để hiển thị và liên kết website trong kết quả tìm kiếm của Perplexity, và không dùng để thu thập nội dung huấn luyện mô hình nền tảng AI. [4] (độ tin cậy: medium)
 - [COMPANY ANNOUNCEMENT / Công bố của công ty] Google cho biết Google-Extended không có chuỗi user agent HTTP riêng; việc thu thập dùng các user agent Google hiện có và token robots.txt chỉ có vai trò kiểm soát. [5] (độ tin cậy: medium)
 - [INFERENCE / Suy luận] Suy luận: tài liệu của OpenAI và Perplexity tách crawler phục vụ tìm kiếm/hiển thị khỏi việc huấn luyện mô hình, nên chủ website có thể cấu hình robots.txt theo mục đích; với Google, nguồn chỉ cho thấy Google-Extended là token robots.txt dùng ở vai trò kiểm soát (không có user agent riêng), chưa đủ để kết luận Google tách tương tự. Cần đọc từng tài liệu gốc vì tên token và phạm vi khác nhau. (độ tin cậy: low)
+- [COMPANY ANNOUNCEMENT / Công bố của công ty] Google liệt kê những việc có thể bỏ qua đối với Google Search, trong đó có: tạo file llms.txt (Google Search không dùng), chia nhỏ nội dung cho AI (không bắt buộc) và viết lại nội dung chỉ dành cho AI (không cần). [6] (độ tin cậy: high)
 
 ## Key companies and market players
 
@@ -45,7 +48,7 @@ Cấu hình robots.txt theo từng crawler (tìm kiếm so với huấn luyện)
 ## Risks and limitations
 
 - [OPINION / Ý kiến] Google khuyên chủ website xem hướng dẫn đánh giá lời khuyên SEO của bên thứ ba khi cân nhắc dịch vụ AEO/GEO; đây là quan điểm của một bên có lợi ích trực tiếp vì Google vận hành Search. [1] (độ tin cậy: medium)
-- [INFERENCE / Suy luận] Suy luận: Google coi GEO vẫn là SEO, còn bài báo GEO coi đây là bài toán tối ưu riêng với kết quả đo được trên benchmark; hai góc nhìn chưa mâu thuẫn trực tiếp vì khác phạm vi, và chưa có nguồn nào trong bộ này đo hiệu quả GEO trên sản phẩm thật (chưa xác minh). (độ tin cậy: low)
+- [INFERENCE / Suy luận] Suy luận: Google coi GEO vẫn là SEO, còn bài báo GEO coi đây là bài toán tối ưu riêng với kết quả đo được trên benchmark; hai góc nhìn chưa mâu thuẫn trực tiếp vì khác phạm vi. Bài báo có thử thêm trên Perplexity nhưng ở quy mô nhỏ, nên chưa đủ để kết luận cho mọi website. (độ tin cậy: low)
 
 ## Vietnam market relevance
 
@@ -85,12 +88,18 @@ Chưa xác minh: không đưa dự báo dài hạn vì bộ nguồn không đủ
     - Nhà xuất bản: Google Crawling Infrastructure
     - Ngày đăng: không rõ
     - Ngày thu thập: 2026-12-12T08:16:46.891Z
+[6] Google's Guide to Optimizing for Generative AI Features on Google Search: Mythbusting — https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en
+    - Nhà xuất bản: Google Search Central
+    - Ngày đăng: không rõ
+    - Ngày thu thập: 2026-12-26T15:26:16.166Z
+[7] GEO: Generative Engine Optimization (full text) — https://arxiv.org/html/2311.09735
+    - Nhà xuất bản: arXiv (Aggarwal et al.; KDD 2024)
+    - Ngày đăng: 2023-11-16T00:00:00.000Z
+    - Ngày thu thập: 2026-12-26T15:26:16.166Z
 
 ## Unresolved questions
 
-Chưa xác minh: kết quả GEO-bench có áp dụng được cho sản phẩm tìm kiếm thật hay không.
-
-Chưa đọc nội dung đầy đủ bài báo GEO (chỉ đọc phần tóm tắt trên arXiv).
+Chưa xác minh: kết quả GEO-bench có áp dụng được cho website bất kỳ trên sản phẩm tìm kiếm thật hay không; phép thử trên Perplexity nạp nguồn bằng cách tải file lên.
 
 Chưa kiểm hành vi thực tế của các crawler trên log máy chủ; chỉ xác nhận điều tài liệu nguồn viết.
 
@@ -98,4 +107,4 @@ Chưa xác minh tên và phạm vi các token robots.txt có còn đúng ở th�
 
 ## Last updated
 
-2026-12-12T08:36:30.979Z
+2026-12-26T15:26:16.166Z

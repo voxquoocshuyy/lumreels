@@ -3,7 +3,7 @@
   "category": "ai-seo-geo",
   "slug": "ai-seo-geo-guidance-and-crawlers",
   "title": "SEO và GEO cho công cụ trả lời AI: Google, OpenAI, Perplexity và nghiên cứu GEO nói gì",
-  "lastUpdated": "2026-12-12T08:36:30.979Z",
+  "lastUpdated": "2026-12-26T15:26:16.166Z",
   "claimIds": [
     "clm_real_seo_01",
     "clm_real_seo_02",
@@ -15,14 +15,19 @@
     "clm_real_seo_08",
     "clm_real_seo_09",
     "clm_real_seo_10",
-    "clm_real_seo_11"
+    "clm_real_seo_11",
+    "clm_real_seo_12",
+    "clm_real_seo_13",
+    "clm_real_seo_14"
   ],
   "documentIds": [
     "doc_real_googleai",
     "doc_real_geopaper",
     "doc_real_openaibots",
     "doc_real_pplxbots",
-    "doc_real_googlecrawl"
+    "doc_real_googlecrawl",
+    "doc_real_googlemyths",
+    "doc_real_geofull"
   ],
   "schemaVersion": 1
 }

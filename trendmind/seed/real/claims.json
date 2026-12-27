@@ -221,7 +221,7 @@
   {
     "id": "clm_real_seo_04",
     "topicId": "topic_real_seo",
-    "text": "Bài báo GEO (Aggarwal và cộng sự, KDD 2024) báo cáo các chiến lược GEO có thể tăng mức hiển thị trong câu trả lời của generative engine tới 40% trên benchmark GEO-bench do chính nhóm tác giả xây dựng; chưa có kiểm chứng trên sản phẩm thực.",
+    "text": "Bài báo GEO (Aggarwal và cộng sự, KDD 2024) báo cáo các chiến lược GEO có thể tăng mức hiển thị trong câu trả lời của generative engine tới 40% trên benchmark GEO-bench do chính nhóm tác giả xây dựng.",
     "kind": "independent_research",
     "confidence": "medium",
     "evidence": [
@@ -339,7 +339,7 @@
   {
     "id": "clm_real_seo_10",
     "topicId": "topic_real_seo",
-    "text": "Suy luận: Google coi GEO vẫn là SEO, còn bài báo GEO coi đây là bài toán tối ưu riêng với kết quả đo được trên benchmark; hai góc nhìn chưa mâu thuẫn trực tiếp vì khác phạm vi, và chưa có nguồn nào trong bộ này đo hiệu quả GEO trên sản phẩm thật (chưa xác minh).",
+    "text": "Suy luận: Google coi GEO vẫn là SEO, còn bài báo GEO coi đây là bài toán tối ưu riêng với kết quả đo được trên benchmark; hai góc nhìn chưa mâu thuẫn trực tiếp vì khác phạm vi. Bài báo có thử thêm trên Perplexity nhưng ở quy mô nhỏ, nên chưa đủ để kết luận cho mọi website.",
     "kind": "inference",
     "confidence": "low",
     "evidence": [
@@ -367,6 +367,77 @@
     "createdAt": "2026-12-12T08:36:30.979Z",
     "workflow": "manual-sample",
     "section": "Medium-term outlook (6-12 months)",
+    "sample": true
+  },
+  {
+    "id": "clm_real_seo_12",
+    "topicId": "topic_real_seo",
+    "text": "Google liệt kê những việc có thể bỏ qua đối với Google Search, trong đó có: tạo file llms.txt (Google Search không dùng), chia nhỏ nội dung cho AI (không bắt buộc) và viết lại nội dung chỉ dành cho AI (không cần).",
+    "kind": "company_announcement",
+    "confidence": "high",
+    "evidence": [
+      {
+        "documentId": "doc_real_googlemyths",
+        "quote": "Here are a few things you can ignore for Google Search"
+      },
+      {
+        "documentId": "doc_real_googlemyths",
+        "quote": "Google Search itself doesn't use them"
+      },
+      {
+        "documentId": "doc_real_googlemyths",
+        "quote": "There's no requirement to break your content into tiny pieces for AI to better understand it"
+      },
+      {
+        "documentId": "doc_real_googlemyths",
+        "quote": "You don't need to write in a specific way just for generative AI search"
+      }
+    ],
+    "createdAt": "2026-12-26T15:26:16.166Z",
+    "workflow": "manual-sample",
+    "section": "Technologies and protocols",
+    "sample": true
+  },
+  {
+    "id": "clm_real_seo_13",
+    "topicId": "topic_real_seo",
+    "text": "Trong bài báo GEO, ba cách tốt nhất (thêm nguồn, thêm trích dẫn, thêm số liệu) tăng tương đối 30-40% trên thước đo Position-Adjusted Word Count của GEO-bench; nhồi từ khóa không hiệu quả.",
+    "kind": "independent_research",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "documentId": "doc_real_geofull",
+        "quote": "our top-performing methods, Cite Sources, Quotation Addition, and Statistics Addition, achieved a relative improvement of 30-40% on the Position-Adjusted Word Count metric"
+      },
+      {
+        "documentId": "doc_real_geofull",
+        "quote": "simple methods like Keyword Stuffing traditionally used in SEO don’t perform well"
+      }
+    ],
+    "createdAt": "2026-12-26T15:26:16.166Z",
+    "workflow": "manual-sample",
+    "section": "Verified developments",
+    "sample": true
+  },
+  {
+    "id": "clm_real_seo_14",
+    "topicId": "topic_real_seo",
+    "text": "Nhóm tác giả bài báo GEO có thử thêm trên Perplexity.ai, một sản phẩm thật, nhưng chỉ với 200 mẫu.",
+    "kind": "independent_research",
+    "confidence": "medium",
+    "evidence": [
+      {
+        "documentId": "doc_real_geofull",
+        "quote": "we evaluate them on Perplexity.ai, a real deployed Generative Engine with a large user base"
+      },
+      {
+        "documentId": "doc_real_geofull",
+        "quote": "We evaluate all our methods on a subset of 200 samples of our test set"
+      }
+    ],
+    "createdAt": "2026-12-26T15:26:16.166Z",
+    "workflow": "manual-sample",
+    "section": "Verified developments",
     "sample": true
   },
   {

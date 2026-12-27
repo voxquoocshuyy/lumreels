@@ -8,11 +8,11 @@
     "angle": "Đặt cạnh nhau lời Google, kết quả một bài báo học thuật và tài liệu crawler, nói rõ cái gì đã đo được và cái gì chưa",
     "title": "GEO có phải môn mới, hay vẫn chỉ là SEO?",
     "hook3s": "GEO là môn mới, hay vẫn chỉ là SEO?",
-    "script30": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Còn một bài báo KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo trên sản phẩm thật, nên hãy đọc nguồn gốc trước khi tin.",
-    "script45": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo hiệu quả trên sản phẩm thật. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT. Hãy đọc tài liệu gốc trước khi chỉnh robots.txt.",
-    "script60": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo hiệu quả trên sản phẩm thật. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT, nhưng vẫn có thể xuất hiện dưới dạng liên kết điều hướng. Vì vậy, trước khi chỉnh robots.txt hay mua dịch vụ GEO, bạn nên đọc tài liệu gốc của từng nhà cung cấp và tự kiểm tra kết quả trên site của mình.",
-    "voiceover": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo hiệu quả trên sản phẩm thật. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT, nhưng vẫn có thể xuất hiện dưới dạng liên kết điều hướng. Vì vậy, trước khi chỉnh robots.txt hay mua dịch vụ GEO, bạn nên đọc tài liệu gốc của từng nhà cung cấp và tự kiểm tra kết quả trên site của mình.",
-    "caption": "GEO là môn mới hay vẫn chỉ là SEO? Google và một bài báo KDD 2024 nhìn GEO ở hai góc khác nhau; trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo trên sản phẩm thật. Nguồn nằm trong phần trích dẫn.",
+    "script30": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Còn một bài báo KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Nhóm tác giả có thử thêm trên Perplexity, nhưng ở quy mô nhỏ, nên hãy đọc nguồn gốc trước khi tin.",
+    "script45": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và nhóm tác giả có thử thêm trên Perplexity, nhưng ở quy mô nhỏ. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT. Hãy đọc tài liệu gốc trước khi chỉnh robots.txt.",
+    "script60": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và nhóm tác giả có thử thêm trên Perplexity, nhưng ở quy mô nhỏ. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT, nhưng vẫn có thể xuất hiện dưới dạng liên kết điều hướng. Vì vậy, trước khi chỉnh robots.txt hay mua dịch vụ GEO, bạn nên đọc tài liệu gốc của từng nhà cung cấp và tự kiểm tra kết quả trên site của mình.",
+    "voiceover": "GEO, tức tối ưu để được công cụ trả lời AI nhắc tới, có phải là một môn mới không? Google nói rằng từ góc nhìn của Google Search, tối ưu cho tìm kiếm AI vẫn là SEO. Ngược lại, một bài báo học thuật KDD 2024 báo cáo chiến lược GEO có thể tăng mức hiển thị tới 40% trên benchmark của chính nhóm tác giả. Hai điều này chưa mâu thuẫn, vì khác phạm vi; và nhóm tác giả có thử thêm trên Perplexity, nhưng ở quy mô nhỏ. Còn ở mặt kỹ thuật, OpenAI cho biết site chặn OAI-SearchBot thì không được hiển thị trong câu trả lời tìm kiếm của ChatGPT, nhưng vẫn có thể xuất hiện dưới dạng liên kết điều hướng. Vì vậy, trước khi chỉnh robots.txt hay mua dịch vụ GEO, bạn nên đọc tài liệu gốc của từng nhà cung cấp và tự kiểm tra kết quả trên site của mình.",
+    "caption": "GEO là môn mới hay vẫn chỉ là SEO? Google và một bài báo KDD 2024 nhìn GEO ở hai góc khác nhau; nhóm tác giả có thử thêm trên Perplexity, nhưng ở quy mô nhỏ. Nguồn nằm trong phần trích dẫn.",
     "cta": "Lưu video này và đọc tài liệu gốc trước khi chỉnh robots.txt.",
     "hashtags": [
       "#GEO",
@@ -23,7 +23,7 @@
     "visuals": [
       "Hai cột đối chiếu: \"Google nói\" và \"Bài báo GEO đo\"",
       "Hiện nhãn loại claim: công bố công ty, nghiên cứu, suy luận",
-      "Gạch chân cụm \"trong các nguồn chúng tôi xem, chưa thấy dữ liệu đo trên sản phẩm thật\"",
+      "Gạch chân cụm \"nhóm tác giả có thử thêm trên Perplexity, nhưng ở quy mô nhỏ\"",
       "Màn hình kết: nhắc đọc tài liệu gốc"
     ],
     "platformVariants": {
@@ -37,7 +37,7 @@
       },
       "instagramReels": {
         "hook": "GEO: môn mới hay SEO?",
-        "caption": "Hai góc nhìn về GEO và điều chúng tôi chưa thấy dữ liệu đo. Lưu lại để đọc nguồn gốc. #GEO #SEO #AIsearch"
+        "caption": "Hai góc nhìn về GEO và giới hạn của kết quả đo. Lưu lại để đọc nguồn gốc. #GEO #SEO #AIsearch"
       }
     },
     "citations": [
@@ -45,7 +45,8 @@
       "clm_real_seo_02",
       "clm_real_seo_04",
       "clm_real_seo_06",
-      "clm_real_seo_10"
+      "clm_real_seo_10",
+      "clm_real_seo_14"
     ],
     "status": "draft",
     "issues": [],

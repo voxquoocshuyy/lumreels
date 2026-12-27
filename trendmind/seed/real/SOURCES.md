@@ -92,7 +92,29 @@ Trạng thái của mọi bản ghi: `sample: true` (SAMPLE: đã kiểm nguồn
 - Dùng trong category: ai-seo-geo
 - Đã xác minh: đoạn trích dưới đây có trên trang (259 ký tự):
   > Through rigorous evaluation, we demonstrate that GEO can boost visibility by up to $40\%$ in generative engine responses. Moreover, we show the efficacy of these strategies varies across domains, underscoring the need for domain-specific optimization methods.
-- Không xác minh được / lưu ý: Chỉ đọc Abstract trang arXiv (ghi "Submitted on 16 Nov 2023", bản v3 sửa 28 Jun 2024, "Accepted to KDD 2024"); chưa đọc paper đầy đủ nên chưa kiểm thiết kế benchmark. Ký hiệu toán "$40\%$" giữ nguyên như trên trang.
+- Không xác minh được / lưu ý: Chỉ đọc Abstract trang arXiv (ghi "Submitted on 16 Nov 2023", bản v3 sửa 28 Jun 2024, "Accepted to KDD 2024"); toàn văn xem doc_real_geofull. Ký hiệu toán "$40\%$" giữ nguyên như trên trang.
+
+### doc_real_googlemyths
+- URL: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en
+- Nhà xuất bản: Google Search Central
+- Tiêu đề: Google's Guide to Optimizing for Generative AI Features on Google Search: Mythbusting
+- Tier: primary
+- Ngày thu thập (retrievedAt): 2026-12-26T15:26:16.166Z
+- Ngày đăng (publishedAt): không rõ
+- Dùng trong category: ai-seo-geo
+- Đã xác minh: từng đoạn dưới đây có trên trang; " […] " là chỗ lược giữa các đoạn:
+  > Here are a few things you can ignore for Google Search […] Google Search itself doesn't use them […] There's no requirement to break your content into tiny pieces for AI to better understand it […] You don't need to write in a specific way just for generative AI search
+
+### doc_real_geofull
+- URL: https://arxiv.org/html/2311.09735
+- Nhà xuất bản: arXiv (Aggarwal et al.; KDD 2024)
+- Tiêu đề: GEO: Generative Engine Optimization (full text)
+- Tier: primary
+- Ngày thu thập (retrievedAt): 2026-12-26T15:26:16.166Z
+- Ngày đăng (publishedAt): 2023-11-16T00:00:00.000Z
+- Dùng trong category: ai-seo-geo
+- Đã xác minh: từng đoạn dưới đây có trên trang; " […] " là chỗ lược giữa các đoạn:
+  > simple methods like Keyword Stuffing traditionally used in SEO don’t perform well […] our top-performing methods, Cite Sources, Quotation Addition, and Statistics Addition, achieved a relative improvement of 30-40% on the Position-Adjusted Word Count metric […] we evaluate them on Perplexity.ai, a real deployed Generative Engine with a large user base […] We evaluate all our methods on a subset of 200 samples of our test set
 
 ### doc_real_openaibots
 - URL: https://developers.openai.com/api/docs/bots
@@ -333,7 +355,7 @@ Trạng thái của mọi bản ghi: `sample: true` (SAMPLE: đã kiểm nguồn
 
 ## Chưa xác minh (tổng hợp)
 
-- Hiệu quả thực tế của GEO trên sản phẩm tìm kiếm thật; hành vi thực tế của các crawler (OpenAI, Perplexity, Google) trên log máy chủ.
+- Hiệu quả của GEO cho website bất kỳ trên sản phẩm tìm kiếm thật (bài báo chỉ thử 200 mẫu trên Perplexity, nạp nguồn bằng file); hành vi thực tế của các crawler (OpenAI, Perplexity, Google) trên log máy chủ.
 - Mọi con số tự công bố của nhà cung cấp (Coinbase CDP "hơn 100 triệu thanh toán x402", Meta/DeepSeek về mô hình của họ, Anthropic về Claude.ai).
 - Có hay chưa một thị trường B2A/kinh tế agent đã thành hình: không có nguồn độc lập (xem báo cáo agent-economy: chỉ hypothesis/opinion/prediction/inference và công bố công ty).
 - Thống kê áp dụng AI của doanh nghiệp Việt Nam; văn bản luật AI chính thức, ngày hiệu lực và nghị định hướng dẫn.

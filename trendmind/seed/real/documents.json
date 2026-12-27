@@ -471,5 +471,41 @@
     ],
     "sourceTier": "primary",
     "sample": true
+  },
+  {
+    "id": "doc_real_googlemyths",
+    "sourceId": "manual",
+    "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en",
+    "canonicalUrl": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en",
+    "title": "Google's Guide to Optimizing for Generative AI Features on Google Search: Mythbusting",
+    "publisher": "Google Search Central",
+    "publishedAt": null,
+    "updatedAt": null,
+    "retrievedAt": "2026-12-26T15:26:16.166Z",
+    "contentHash": "9d809e7adbcb214fc886153883b67f3cd78624a6089650660ff1978cc446c3b6",
+    "excerpt": "Here are a few things you can ignore for Google Search […] Google Search itself doesn't use them […] There's no requirement to break your content into tiny pieces for AI to better understand it […] You don't need to write in a specific way just for generative AI search",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
+  },
+  {
+    "id": "doc_real_geofull",
+    "sourceId": "manual",
+    "url": "https://arxiv.org/html/2311.09735",
+    "canonicalUrl": "https://arxiv.org/html/2311.09735",
+    "title": "GEO: Generative Engine Optimization (full text)",
+    "publisher": "arXiv (Aggarwal et al.; KDD 2024)",
+    "publishedAt": "2023-11-16T00:00:00.000Z",
+    "updatedAt": "2024-06-28T00:00:00.000Z",
+    "retrievedAt": "2026-12-26T15:26:16.166Z",
+    "contentHash": "b8bab037e854f94c98e9410a127c576fe895b6ae13f477a28857db01b7823ce0",
+    "excerpt": "simple methods like Keyword Stuffing traditionally used in SEO don’t perform well […] our top-performing methods, Cite Sources, Quotation Addition, and Statistics Addition, achieved a relative improvement of 30-40% on the Position-Adjusted Word Count metric […] we evaluate them on Perplexity.ai, a real deployed Generative Engine with a large user base […] We evaluate all our methods on a subset of 200 samples of our test set",
+    "topicIds": [
+      "topic_real_seo"
+    ],
+    "sourceTier": "primary",
+    "sample": true
   }
 ]
