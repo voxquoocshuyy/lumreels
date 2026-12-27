@@ -3,7 +3,7 @@
 - **Một ý duy nhất:** Tự nghĩ trước, hỏi AI sau.
 - **Mẫu:** 042 Bauhaus phá ngộ nhận. **Job:** `jobs/261227031224-042-ce2b`.
 - **Giọng, độ dài:** VieNeu "Thanh Bình", 55,4 giây, 177 từ.
-- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. **Giọng đọc chưa có người nghe xác nhận.**
+- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. Chủ kênh đã nghe và xác nhận giọng ngày 27/12/2026.
 - **Mô tả khi đăng:** Nghiên cứu của MIT đo 54 người lúc viết văn, không đo trí thông minh, và nhóm tác giả xin đừng dùng chữ "ngu" hay "thối não". Nguồn: MIT Media Lab, Your Brain on ChatGPT.
 - **Thẻ:** #ChatGPT #HocTap #KiemChung
 

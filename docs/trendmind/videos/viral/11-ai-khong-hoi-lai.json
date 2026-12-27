@@ -1,0 +1,96 @@
+{
+ "topic": "AI không hỏi lại khi việc được giao thiếu thông tin",
+ "evergreen": false,
+ "latestDevelopment": {
+  "at": "2026-12-25T00:00:00Z",
+  "url": "https://gekro.com/news/2026-12-25/",
+  "what": "báo chí bắt đầu đưa tin bài thử MultiVerse ngày 25-26/12; bài gốc trên arXiv ngày 27/11/2026"
+ },
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2611.37957",
+   "primary": true
+  },
+  {
+   "url": "https://lapaasvoice.com/google-deepminds-new-benchmark-finds-even-top-ai-agents-still-fail-nearly-33-of-everyday-tasks"
+  }
+ ],
+ "sameAngle": {
+  "count": 0,
+  "how": "tìm web ngày 27/12/2026 bằng tiếng Việt và trong youtube.com: chưa thấy video tiếng Việt nào về góc này; chỉ một lượt tìm nên có thể sót"
+ },
+ "lines": [
+  "AI báo xong việc? Đừng vội tin!",
+  "Khách đặt 24 cái bánh.",
+  "AI ghi một cái, rồi báo khách: Xong rồi ạ!",
+  "Nhân viên quên dặn số lượng.",
+  "Nhưng AI không hỏi, cũng không báo.",
+  "Nó tự điền số một.",
+  "Google DeepMind cố tình giao cho AI những việc thiếu thông tin như vậy.",
+  "Cứ 10 lần, gần 3 lần AI làm luôn, không hỏi câu nào.",
+  "Và đoán bừa thì gần như sai hết.",
+  "Cũng đơn bánh đó, lần khác AI chịu hỏi,",
+  "và ghi đủ 24 cái.",
+  "Nên khi giao việc, bạn thêm một câu: Thiếu gì thì hỏi tôi trước.",
+  "AI của bạn từng tự đoán như vậy chưa?",
+  "Trả lời một chữ: rồi, hay chưa.",
+  "[Tên kênh] Theo dõi kênh, kẻo bị AI qua mặt."
+ ],
+ "signals": [
+  {
+   "url": "https://www.youtube.com/watch?v=qbCim1OnMjk",
+   "title": "What Exactly Happened at the OpenAI Agent Wedding?",
+   "publishedAt": "2026-12-25T07:47:23-08:00",
+   "checkedAt": "2026-12-27T10:00:45Z",
+   "views": 87935
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SutXMmyZ25Q",
+   "title": "Dozens of AI Agents Confessed at 3AM. Nobody Asked.",
+   "publishedAt": "2026-12-25T16:35:49-08:00",
+   "checkedAt": "2026-12-27T10:00:45Z",
+   "views": 4575
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WReqCJNBtYs",
+   "title": "The AI Agent Sh*tshow Nobody Wants To Admit",
+   "publishedAt": "2026-12-24T04:30:26-08:00",
+   "checkedAt": "2026-12-27T10:00:45Z",
+   "views": 1266
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qKWTpSOHZGo",
+   "title": "OpenAI AI Agents Made a Daughter and Held a Wedding",
+   "publishedAt": "2026-12-23T04:03:45-08:00",
+   "checkedAt": "2026-12-27T10:00:45Z",
+   "views": 26
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=T8zlam2jkBU",
+   "title": "OpenAI AIs Were Supposed to WORK. They Got MARRIED.",
+   "publishedAt": "2026-12-24T09:25:34-08:00",
+   "checkedAt": "2026-12-27T10:00:45Z",
+   "views": 21
+  }
+ ],
+ "evaluatedAt": "2026-12-27T10:05:33.510Z",
+ "judge": {
+  "curiosity": {
+   "score": 3,
+   "why": "câu đầu bình thường, phải đợi câu 2 mới có chuyện"
+  },
+  "clarity": {
+   "score": 4,
+   "why": "câu đầu dễ hiểu"
+  },
+  "relatable": {
+   "score": 4.5,
+   "why": "đặt bánh, giao việc thiếu thông tin rất đời"
+  },
+  "plain": {
+   "score": 3,
+   "why": "tên Google DeepMind và nhiều tỉ lệ làm mệt"
+  }
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 3, trộn với một bản rút gọn kiểu video 08 và một bản nháp; sau đó bỏ một câu tỉ lệ và đổi hai từ theo đúng góp ý, không chấm lại. Sau đó chủ kênh yêu cầu thêm hook và outro: một subagent chấm 6 hook, 4 outro và chọn; hook cuối ghép từ gợi ý của giám khảo. Bốn điểm ở trên vẫn là điểm vòng 3, chưa chấm lại với hook mới"
+}

@@ -3,7 +3,7 @@
 - **Một ý duy nhất:** Mật khẩu gia đình chống cuộc gọi giả.
 - **Mẫu:** 127 Đông Hồ có thanh máu. **Job:** `jobs/261227033426-127-7fe8`.
 - **Giọng, độ dài:** VieNeu "Thanh Bình", 48,1 giây, 154 từ.
-- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. **Giọng đọc chưa có người nghe xác nhận.**
+- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. Chủ kênh đã nghe và xác nhận giọng ngày 27/12/2026.
 - **Mô tả khi đăng:** Giống mặt, giống giọng vẫn chưa chắc là người thật. Cúp máy, gọi lại số đã lưu, hỏi mật khẩu gia đình. Nguồn: cảnh báo 21/12/2026 của Công an tỉnh Cà Mau (Báo Lào Cai), khuyến cáo của FBI.
 - **Thẻ:** #LuaDao #Tet2027 #KiemChung
 

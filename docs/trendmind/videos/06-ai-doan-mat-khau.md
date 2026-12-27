@@ -3,7 +3,7 @@
 - **Một ý duy nhất:** Âm thanh gõ phím mới là phần chính ở clip bàn phím.
 - **Mẫu:** 138 Khung thoại phổ âm. **Job:** `jobs/261227031222-138-fb63`.
 - **Giọng, độ dài:** VieNeu "Thanh Bình", 53,8 giây, 179 từ.
-- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. **Giọng đọc chưa có người nghe xác nhận.**
+- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. Chủ kênh đã nghe và xác nhận giọng ngày 27/12/2026.
 - **Mô tả khi đăng:** Clip AI đoán mật khẩu có thật nhưng hay bị kể thiếu: chỉ 5 video, và ở clip bàn phím thì tiếng gõ giúp AI nhiều hơn hình bàn tay. Nguồn: Decrypt 16/12/2026, What the Fact 13/12/2026.
 - **Thẻ:** #BaoMat #ChatGPT #KiemChung
 

@@ -3,7 +3,7 @@
 - **Một ý duy nhất:** Nhãn AI rơi mất khi video bị chép lại.
 - **Mẫu:** 095 Bìa tạp chí pulp halftone. **Job:** `jobs/261227031246-095-9b09`.
 - **Giọng, độ dài:** VieNeu "Thanh Bình", 56,2 giây, 182 từ.
-- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. **Giọng đọc chưa có người nghe xác nhận.**
+- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. Chủ kênh đã nghe và xác nhận giọng ngày 27/12/2026.
 - **Mô tả khi đăng:** Clip robot Tesla trát trần 7,6 triệu lượt xem là ý tưởng vẽ bằng AI; bài gốc có ghi, bản chép thì không. Nguồn: The Paper 30/11/2026, Factiz 28/11/2026 và kênh kiểm chứng trên YouTube 3/12/2026.
 - **Thẻ:** #Robot #VideoAI #KiemChung
 

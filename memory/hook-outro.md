@@ -29,3 +29,10 @@ Nguồn: bảng tính của chủ kênh (link trong `channel.md`, chỉ có trê
 - Video 04: hook #2 lật bằng chi tiết ít người biết, outro hai lựa chọn của #5.
 - Video 03: hook #3 (câu hỏi + bằng chứng) và "Khoan đã" của #24, outro chọn phe (#5, #10).
 - Video 05–10: outro hai lựa chọn "Một… Hai… Bình luận số của bạn". Lần chấm mù: hook người thân ("Mẹ gọi video vay tiền. Nhưng đó không phải mẹ.") cao nhất, 4,5/5; hook có tên tổ chức lạ hoặc con số khô thấp nhất. Trả lời "Không" ngay câu hai làm giảm tò mò.
+- Video 11: hook cảnh báo "AI báo xong việc? Đừng vội tin!", outro câu hỏi một chữ rồi mời theo dõi kèm lý do.
+
+## Yêu cầu của chủ kênh (27/12/2026)
+Bản đầu video 11 vào thẳng câu chuyện và kết bằng câu hỏi, bị chê "thiếu hook viral và outro". Mỗi video phải có:
+- **Hook riêng 2 giây đầu**, đứng trước câu chuyện: một câu gây tò mò, có hình lật và thẻ chữ lớn.
+- **Outro rõ ràng** sau câu hỏi: mời theo dõi kèm lý do, thẻ chữ trên màn hình, chốt bằng một chi tiết vui. Chỉ có câu hỏi bình luận thì chưa đủ.
+- Khi đọc tên kênh, đặt ở đầu câu; đứng giữa câu máy nghe nhầm. Không để tiếng động trùng chữ đó.

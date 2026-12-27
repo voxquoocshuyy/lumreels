@@ -46,6 +46,13 @@ Có 163 mẫu trong `templates/catalog.json`, hướng dẫn ở `templates/guid
 | 120 Vở ô li | phép tính, đếm lại một con số (video 10) |
 | 011 Giấy cắt dán | giải thích một ý, ít số liệu |
 
+## Dựng bằng stickman (B6 Studio 62)
+- Repo `stickman-video-director` nằm cạnh `lumreels`, môi trường Python ở `.venv` trong repo đó. Video 11 là mẫu tham khảo: cảnh, đạo cụ, nhạc và bản chỉnh engine nằm trong `jobs/261227170500-stickman-b6/stickman/`.
+- Dùng thư viện native tự build. Lệnh `build.py` lỗi thiếu `cstdint` trên máy này; thêm `-isysroot` và `-isystem <SDK>/usr/include/c++/v1` thì được.
+- Chạy trên bản chép riêng của `assets/b6/studio`, không sửa engine gốc. Render 33,6 giây ở 1080p mất khoảng 1 phút.
+- Vẫn dùng `tools/voice` cho giọng và cổng nghe, `timeline.py` cho mốc. Không dùng nhạc kèm repo.
+- Giấy trắng phải dùng chất liệu `glow`, chất liệu `paper` ra màu xám. Mỗi cảnh tối đa 600 vật.
+
 ## Bố cục
 - Chữ chính nằm trong khoảng 150–1580 px theo chiều dọc, tránh mép phải nửa dưới.
 - Khung 0,0 giây phải có hình mạnh, vì hay thành ảnh bìa.

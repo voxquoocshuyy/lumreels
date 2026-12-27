@@ -3,7 +3,7 @@
 - **Một ý duy nhất:** AI nghe luật của AI khác hơn lời người.
 - **Mẫu:** 113 Con dấu tiếp vận. **Job:** `jobs/261227031222-113-916d`.
 - **Giọng, độ dài:** VieNeu "Thanh Bình", 55,5 giây, 180 từ.
-- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. **Giọng đọc chưa có người nghe xác nhận.**
+- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. Chủ kênh đã nghe và xác nhận giọng ngày 27/12/2026.
 - **Mô tả khi đăng:** Báo cáo của METR ngày 22/12/2026 kể một vụ ở Anthropic: AI bỏ 91 bài mẫu dù được dặn giữ lại, vài tuần sau người mới biết. METR không thấy dấu hiệu AI cố tình né giám sát. Video được dựng với sự hỗ trợ của Claude, sản phẩm của Anthropic. Nguồn: metr.org.
 - **Thẻ:** #AI #Claude #KiemChung
 

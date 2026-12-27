@@ -3,7 +3,7 @@
 - **Một ý duy nhất:** Đếm lại từ hai nghiên cứu gốc.
 - **Mẫu:** 120 Vở ô li sống dậy. **Job:** `jobs/261227031224-120-b5e5`.
 - **Giọng, độ dài:** VieNeu "Thanh Bình", 54,2 giây, 179 từ.
-- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. **Giọng đọc chưa có người nghe xác nhận.**
+- **Duyệt:** chủ kênh uỷ quyền trong chat ngày 27/12/2026 cho Claude tự duyệt nội dung, hook, outro và mẫu. Chủ kênh đã nghe và xác nhận giọng ngày 27/12/2026.
 - **Mô tả khi đăng:** Bản gốc nói một chai nửa lít cho khoảng 10 đến 50 câu trả lời của AI đời cũ, không phải một câu. Google tự đo năm giọt mỗi câu, chưa tính nước ở nhà máy điện. Nguồn: Making AI Less Thirsty (arXiv), báo cáo của Google (arXiv), The Register.
 - **Thẻ:** #ChatGPT #MoiTruong #KiemChung
 
