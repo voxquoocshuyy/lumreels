@@ -17,6 +17,38 @@
   // Không dùng requestAnimationFrame (HyperFrames cấm vì chạy theo đồng hồ thật).
   function nextFrame() { return Promise.resolve(); }
 
+  // ---- font ----
+  var VI_SAMPLE = 'ẮẰẲẴẶ ẤẦẨẪẬ ĐƯƠ Ữ Ỷ Ệ Ọ đươ ệọ 0123456789';
+  /** Chờ font tải xong. specs: mảng chuỗi CSS font ("800 120px 'Barlow Condensed'"); bỏ trống = mọi font
+   *  mà các phần tử chữ trong trang đang dùng. Dùng TRƯỚC khi vẽ chữ lên canvas/WebGL. */
+  function fontsReady(specs) {
+    if (!document.fonts) return Promise.resolve();
+    if (!specs) {
+      var seen = {};
+      specs = [];
+      textElements().forEach(function (el) {
+        var cs = getComputedStyle(el);
+        var k = cs.fontStyle + ' ' + cs.fontWeight + ' 40px ' + cs.fontFamily;
+        if (!seen[k]) { seen[k] = 1; specs.push(k); }
+      });
+    }
+    return Promise.all(specs.map(function (s) { return document.fonts.load(s, VI_SAMPLE).catch(function () {}); }))
+      .then(function () { return document.fonts.ready; });
+  }
+  function textElements() {
+    var out = [];
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var n;
+    while ((n = walker.nextNode())) {
+      if (!n.nodeValue || !n.nodeValue.trim()) continue;
+      var el = n.parentElement;
+      if (!el || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(el.tagName)) continue;
+      if (out.indexOf(el) < 0) out.push(el);
+    }
+    return out;
+  }
+  // (Khối font đặt TRƯỚC define: `hyperframes lint` so vị trí chữ giữa document.fonts.ready và chỗ gán __timelines.)
+
   function define(opts) {
     if (!opts || typeof opts.render !== 'function') throw new Error('VideoScene.define cần render(t)');
     var duration = Number(opts.duration) || 8;
@@ -99,36 +131,6 @@
     return (n < 0 ? '-' : '') + out;
   }
 
-  // ---- font ----
-  var VI_SAMPLE = 'ẮẰẲẴẶ ẤẦẨẪẬ ĐƯƠ Ữ Ỷ Ệ Ọ đươ ệọ 0123456789';
-  /** Chờ font tải xong. specs: mảng chuỗi CSS font ("800 120px 'Barlow Condensed'"); bỏ trống = mọi font
-   *  mà các phần tử chữ trong trang đang dùng. Dùng TRƯỚC khi vẽ chữ lên canvas/WebGL. */
-  function fontsReady(specs) {
-    if (!document.fonts) return Promise.resolve();
-    if (!specs) {
-      var seen = {};
-      specs = [];
-      textElements().forEach(function (el) {
-        var cs = getComputedStyle(el);
-        var k = cs.fontStyle + ' ' + cs.fontWeight + ' 40px ' + cs.fontFamily;
-        if (!seen[k]) { seen[k] = 1; specs.push(k); }
-      });
-    }
-    return Promise.all(specs.map(function (s) { return document.fonts.load(s, VI_SAMPLE).catch(function () {}); }))
-      .then(function () { return document.fonts.ready; });
-  }
-  function textElements() {
-    var out = [];
-    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    var n;
-    while ((n = walker.nextNode())) {
-      if (!n.nodeValue || !n.nodeValue.trim()) continue;
-      var el = n.parentElement;
-      if (!el || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(el.tagName)) continue;
-      if (out.indexOf(el) < 0) out.push(el);
-    }
-    return out;
-  }
   function firstFamily(ff) { return String(ff).split(',')[0].trim().replace(/^["']|["']$/g, ''); }
   var GENERIC = /^(serif|sans-serif|monospace|cursive|fantasy|system-ui|ui-sans-serif|ui-serif|ui-monospace|emoji|math)$/i;
   /** Báo chữ đang hiển thị bằng font hệ thống / thiếu glyph. Engine gọi sau khi seek. */
