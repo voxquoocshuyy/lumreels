@@ -1,0 +1,93 @@
+{
+ "topic": "AI nhìn tay gõ đoán mật khẩu",
+ "signalNote": "VMKci092Muc là thử nghiệm khác của cùng mô hình GPT-6.3 Astra, tín hiệu liền kề",
+ "latestDevelopment": {
+  "at": "2026-12-16T12:00:00Z",
+  "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+  "what": "DesignArena công bố thử nghiệm đoán mã mở khóa"
+ },
+ "sources": [
+  {
+   "url": "https://x.com/Intelligence_ai",
+   "primary": true
+  },
+  {
+   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
+  },
+  {
+   "url": "https://whatthefact.app/fact-checks/2026-12-13-gpt-6-3-astra-reads-keystrokes-from-phone-video-of-hands"
+  }
+ ],
+ "sameAngle": {
+  "count": 1,
+  "how": "tìm web tiếng Việt ngày 27/12/2026: có bài tiếng Việt đưa tin thử nghiệm, một bài nói tới vai trò của âm thanh. Chưa kiểm được Shorts tiếng Việt"
+ },
+ "lines": [
+  "AI nhìn tay bạn gõ là đoán ra mật khẩu?",
+  "Tin này đang lan khắp nơi. Nhưng nó quên kể: AI còn nghe lén nữa.",
+  "Người ta quay cảnh bấm mã khóa điện thoại, màn hình bị che kín.",
+  "AI mới của hãng làm ra ChatGPT đoán trúng bốn trên năm video, trong mười lần thử đầu.",
+  "Nghe sợ thật. Khoan đã.",
+  "Năm video thì quá ít để kết luận.",
+  "Còn nghe lén là sao? Đó là clip thứ hai: đoán chữ gõ trên máy tính.",
+  "Người làm clip kể: tiếng gõ giúp AI nhiều hơn hình bàn tay.",
+  "AI còn được nghe trước tiếng gõ của người đó, trên đúng bàn phím đó.",
+  "Đổi sang gõ bừa vài chữ, AI gần như bó tay.",
+  "Vậy có cần lo không? Lo vừa đủ thôi.",
+  "Đang gọi video mà phải gõ mật khẩu? Tắt tiếng trước đã.",
+  "Ở chỗ đông người, mở máy bằng vân tay hoặc khuôn mặt.",
+  "Bạn đang mở điện thoại bằng gì?",
+  "Một: mã số. Hai: vân tay hoặc khuôn mặt.",
+  "Bình luận số của bạn."
+ ],
+ "signals": [
+  {
+   "url": "https://www.youtube.com/watch?v=1-khcO1reIM",
+   "title": "AI Can Read What You Type (it's scary)",
+   "publishedAt": "2026-12-18T09:45:32-08:00",
+   "checkedAt": "2026-12-27T03:02:40Z",
+   "views": 182402
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VMKci092Muc",
+   "title": "Can GPT-6.3 Astra piece together shredded documents? We tested it out",
+   "publishedAt": "2026-12-17T17:57:15-08:00",
+   "checkedAt": "2026-12-27T03:02:43Z",
+   "views": 105685
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ivJb4eDpAsQ",
+   "title": "GPT-6.3 Astra Can Now Guess Your Phone Passcode From a Video | AI News",
+   "publishedAt": "2026-12-16T09:15:10-08:00",
+   "checkedAt": "2026-12-27T03:02:38Z",
+   "views": 7440
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jvblIoYviuk",
+   "title": "GPT-6.3 Astra Guessing Hidden PINs, Handwriting & Lip-Reading",
+   "publishedAt": "2026-12-18T11:41:28-08:00",
+   "checkedAt": "2026-12-27T03:02:33Z",
+   "views": 237
+  }
+ ],
+ "evaluatedAt": "2026-12-27T03:34:14Z",
+ "judge": {
+  "curiosity": {
+   "score": 4,
+   "why": "sợ lộ mật khẩu nên dừng tay ngay"
+  },
+  "clarity": {
+   "score": 4,
+   "why": "câu đầu hiểu liền"
+  },
+  "relatable": {
+   "score": 4,
+   "why": "ngày nào cũng mở khóa điện thoại"
+  },
+  "plain": {
+   "score": 3,
+   "why": "hai thí nghiệm chuyển nhau không báo rõ"
+  }
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 2, trộn với kịch bản video 04 và một bản nháp kém; sau đó sửa vài câu theo đúng gợi ý của giám khảo, không chấm lại"
+}

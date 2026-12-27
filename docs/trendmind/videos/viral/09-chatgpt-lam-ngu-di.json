@@ -1,0 +1,90 @@
+{
+ "topic": "ChatGPT có làm bạn kém thông minh đi không",
+ "evergreen": true,
+ "latestDevelopment": {
+  "at": "2025-12-31T21:13:04Z",
+  "url": "https://arxiv.org/abs/2506.08872",
+  "what": "bản thứ hai của bài nghiên cứu trên arXiv"
+ },
+ "sources": [
+  {
+   "url": "https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/",
+   "primary": true
+  },
+  {
+   "url": "https://arxiv.org/abs/2506.08872",
+   "primary": true
+  }
+ ],
+ "sameAngle": {
+  "count": 2,
+  "how": "tìm web tiếng Việt ngày 27/12/2026: nhiều bài nói ChatGPT làm mòn não, chưa thấy bài nào lấy lời dặn của chính nhóm nghiên cứu làm trọng tâm; tính dè dặt là 2"
+ },
+ "lines": [
+  "Dùng ChatGPT nhiều có làm bạn ngu đi?",
+  "54 người đã đội mũ đo sóng não để tìm hiểu. Và có một chuyện lạ.",
+  "Họ ngồi viết văn. Nhóm một dùng ChatGPT. Nhóm hai tìm trên mạng. Nhóm ba tự viết.",
+  "Viết xong vài phút, nhóm ChatGPT khó nhắc lại câu của chính mình.",
+  "Lúc viết, các vùng não của họ cũng ít phối hợp với nhau nhất.",
+  "Khoan đã. Vậy là ngu đi còn gì?",
+  "Không. Chính nhóm nghiên cứu ở đại học MIT xin đừng dùng chữ đó.",
+  "Họ chỉ đo lúc viết văn, không đo trí thông minh.",
+  "Người tham gia ít. Lúc công bố, kết quả cũng chưa được chuyên gia khác kiểm tra.",
+  "Nhưng có một chi tiết bạn dùng được ngay.",
+  "Sau đó, nhóm tự viết được cho dùng ChatGPT. Họ lại nhớ bài tốt hơn.",
+  "Vậy lần tới viết gì, hãy tự viết ba dòng trước. Rồi mới hỏi AI.",
+  "Còn bạn, bạn hay làm cách nào?",
+  "Một: hỏi AI luôn. Hai: tự nghĩ trước.",
+  "Bình luận số của bạn."
+ ],
+ "signals": [
+  {
+   "url": "https://www.youtube.com/watch?v=52FiVExXfnU",
+   "title": "AI Does Something Horrifying To Human Thinking",
+   "publishedAt": "2026-06-20T07:30:06-07:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 279357
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=g6DYjKLRRGA",
+   "title": "Does ChatGPT make you dumber? MIT Study Explained.",
+   "publishedAt": "2025-06-25T03:01:07-07:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 109764
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SRdvWGqQptA",
+   "title": "The DANGEROUS Cost of Letting ChatGPT Think",
+   "publishedAt": "2025-09-30T06:15:05-07:00",
+   "checkedAt": "2026-12-27T03:04:15Z",
+   "views": 23821
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=R_rorC8gj2o",
+   "title": "Is Using ChatGPT to Write Your Essay Bad for Your Brain? New MIT Study Explained.",
+   "publishedAt": "2025-06-26T15:09:17-07:00",
+   "checkedAt": "2026-12-27T03:04:17Z",
+   "views": 26472
+  }
+ ],
+ "evaluatedAt": "2026-12-27T03:34:14Z",
+ "judge": {
+  "curiosity": {
+   "score": 4,
+   "why": "đúng nỗi lo của người hay dùng ChatGPT, mũ đo sóng não thêm lý do ở lại"
+  },
+  "clarity": {
+   "score": 4.5,
+   "why": "câu 1 hiểu ngay, câu 2 rõ"
+  },
+  "relatable": {
+   "score": 4,
+   "why": "dùng ChatGPT viết bài, tin nhắn, có mẹo làm được ngay"
+  },
+  "plain": {
+   "score": 4,
+   "why": "câu ngắn, ba nhóm dễ theo, kết luận rõ"
+  }
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 3 (vòng 2 được 64, chưa đạt), trộn với video 04 và 08; sau đó sửa một câu theo góp ý"
+}

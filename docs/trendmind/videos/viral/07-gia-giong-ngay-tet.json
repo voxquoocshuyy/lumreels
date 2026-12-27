@@ -1,0 +1,91 @@
+{
+ "topic": "Cuộc gọi giả mặt giả giọng người thân dịp Tết",
+ "evergreen": true,
+ "signalNote": "video tiếng Việt cũ, tín hiệu yếu: chấm theo diện dùng lâu dài",
+ "latestDevelopment": {
+  "at": "2026-12-22T09:42:00Z",
+  "url": "https://baolaocai.vn/8-thu-doan-lua-dao-truc-tuyen-can-canh-giac-dip-cuoi-nam-va-tet-2027-post918129.html",
+  "what": "Báo Lào Cai đăng cảnh báo ngày 21/12 của Công an tỉnh Cà Mau"
+ },
+ "sources": [
+  {
+   "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+   "primary": true
+  },
+  {
+   "url": "https://baolaocai.vn/8-thu-doan-lua-dao-truc-tuyen-can-canh-giac-dip-cuoi-nam-va-tet-2027-post918129.html"
+  }
+ ],
+ "sameAngle": {
+  "count": 2,
+  "how": "tìm YouTube tiếng Việt ngày 27/12/2026: nhiều video cảnh báo chung, chưa thấy video nào lấy mật khẩu gia đình làm trọng tâm; tính dè dặt là 2"
+ },
+ "lines": [
+  "Mẹ gọi video vay tiền. Nhưng đó không phải mẹ.",
+  "Đúng khuôn mặt, đúng giọng nói. Tất cả do AI làm giả.",
+  "Công an Cà Mau vừa cảnh báo chiêu này, ngay trước Tết.",
+  "Kẻ gian dựng giọng người thân đang gặp nạn, rồi đòi tiền gấp.",
+  "Nhìn thật kỹ là biết giả? Chưa chắc.",
+  "Giống mặt, giống giọng, vẫn chưa chắc là người thật.",
+  "Nhớ ba bước này.",
+  "Một: cúp máy. Gọi lại đúng số bạn đã lưu.",
+  "Hai: hỏi mật khẩu gia đình.",
+  "Đó là một câu chỉ nhà mình biết, như tên con mèo hồi nhỏ.",
+  "Ba: họ càng vội, mình càng chậm.",
+  "Lỡ chuyển tiền rồi? Gọi ngân hàng và công an ngay, giữ lại tin nhắn.",
+  "Tối nay, gửi video này vào nhóm gia đình, rồi chọn một mật khẩu.",
+  "Nhà bạn có mật khẩu gia đình chưa?",
+  "Một: có rồi. Hai: chưa có.",
+  "Bình luận số của bạn."
+ ],
+ "signals": [
+  {
+   "url": "https://www.youtube.com/watch?v=tnWzPOaTWIw",
+   "title": "Cảnh báo: Công an 'dỏm' gọi video lừa đảo, thu dữ liệu khuôn mặt",
+   "publishedAt": "2023-04-14T04:00:11-07:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 255248
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yunhMrh5gio",
+   "title": "Công an phát cảnh báo khẩn: Chiếc loa \"ting ting\" quen thuộc có thể khiến bạn mất tiền mà không biết",
+   "publishedAt": "2026-06-11T04:00:08-07:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 32890
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=U52aCTNRb7g",
+   "title": "Cảnh báo chiêu ghép mặt, giọng nói giống người thân để lừa đảo   | VTC14",
+   "publishedAt": "2023-03-26T05:44:35-07:00",
+   "checkedAt": "2026-12-27T03:02:49Z",
+   "views": 62006
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oHNqrvMgPxE",
+   "title": "Cảnh báo hình thức lừa đảo bằng Deepfake để giả giọng, mặt người thân | VTV24",
+   "publishedAt": "2023-03-26T20:00:15-07:00",
+   "checkedAt": "2026-12-27T03:02:47Z",
+   "views": 42079
+  }
+ ],
+ "evaluatedAt": "2026-12-27T03:34:14Z",
+ "judge": {
+  "curiosity": {
+   "score": 4.5,
+   "why": "rợn người, dừng tay liền"
+  },
+  "clarity": {
+   "score": 4.5,
+   "why": "hai câu cực ngắn, hiểu tức thì"
+  },
+  "relatable": {
+   "score": 4.5,
+   "why": "ai cũng có gia đình, lại sát Tết"
+  },
+  "plain": {
+   "score": 4.5,
+   "why": "ba bước rõ, từ ngữ đời thường"
+  }
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 2, trộn với kịch bản video 04 và một bản nháp kém; sau đó sửa vài câu theo đúng gợi ý của giám khảo, không chấm lại"
+}

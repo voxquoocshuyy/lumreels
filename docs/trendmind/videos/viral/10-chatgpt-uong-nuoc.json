@@ -1,0 +1,95 @@
+{
+ "topic": "Một câu hỏi ChatGPT có tốn một chai nước không",
+ "evergreen": true,
+ "latestDevelopment": {
+  "at": "2026-11-27T12:00:17Z",
+  "url": "https://www.youtube.com/watch?v=PPfBu5_0WXI",
+  "what": "video về nước của ChatGPT vẫn đang được xem nhiều"
+ },
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2304.03271",
+   "primary": true
+  },
+  {
+   "url": "https://arxiv.org/abs/2508.15734",
+   "primary": true
+  },
+  {
+   "url": "https://www.theregister.com/2025/08/22/googles_gemini_water/"
+  }
+ ],
+ "sameAngle": {
+  "count": 2,
+  "how": "tìm web ngày 27/12/2026: chủ yếu bài tiếng Anh, chưa thấy bài tiếng Việt truy lại hai bài nghiên cứu gốc; tính dè dặt là 2"
+ },
+ "lines": [
+  "Hỏi ChatGPT một câu, tốn cả chai nước?",
+  "Bạn chắc đã nghe câu này. Nhưng nó sai ngay từ chỗ đếm.",
+  "AI không uống nước. Máy chủ nóng lên, nên cần nước để làm mát.",
+  "Con số một chai đến từ một nghiên cứu năm 2023.",
+  "Bản gốc viết: một chai nửa lít cho khoảng 10 đến 50 câu trả lời.",
+  "Tức mỗi câu chỉ khoảng một đến ba thìa canh.",
+  "Khoan đã. Đó là AI đời cũ.",
+  "Năm 2025, Google tự đo AI của mình: khoảng năm giọt nước mỗi câu.",
+  "Tính ra, hỏi gần hai nghìn câu mới hết một chai.",
+  "Vậy là hết lo? Chưa chắc.",
+  "Mỗi hãng một khác. Và số này do Google tự công bố, chưa tính nước ở nhà máy điện.",
+  "Cả thế giới cùng hỏi mỗi ngày, năm giọt cũng thành nhiều.",
+  "Nên bạn cứ hỏi, đừng áy náy vì một câu.",
+  "Ai nói một câu một chai, gửi họ video này.",
+  "Trước giờ bạn có tin chuyện đó không?",
+  "Một: có tin. Hai: không tin.",
+  "Bình luận số của bạn."
+ ],
+ "signals": [
+  {
+   "url": "https://www.youtube.com/watch?v=PPfBu5_0WXI",
+   "title": "How Much Water Does ChatGPT Drink? 💧",
+   "publishedAt": "2026-11-27T04:00:17-08:00",
+   "checkedAt": "2026-12-27T03:03:09Z",
+   "views": 390641
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fPvczKWxgTA",
+   "title": "What AI Data Centers Really Do With All That Water",
+   "publishedAt": "2026-11-21T14:20:36-08:00",
+   "checkedAt": "2026-12-27T03:03:11Z",
+   "views": 327154
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iRgojTYUjmA",
+   "title": "Guess How Much Water It Takes To Ask ChatGPT A Question | Really? no, Really? Podcast",
+   "publishedAt": "2026-02-17T08:00:06-08:00",
+   "checkedAt": "2026-12-27T03:03:15Z",
+   "views": 6693
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=g95p9-paRfw",
+   "title": "AI Data Centers Use 10 Million Gallons of Water a Day - Here's Why",
+   "publishedAt": "2026-11-14T10:09:30-08:00",
+   "checkedAt": "2026-12-27T03:03:17Z",
+   "views": 7
+  }
+ ],
+ "evaluatedAt": "2026-12-27T03:34:14Z",
+ "judge": {
+  "curiosity": {
+   "score": 4,
+   "why": "nghe quen mà bị bảo là sai nên muốn biết"
+  },
+  "clarity": {
+   "score": 4,
+   "why": "câu đầu rõ"
+  },
+  "relatable": {
+   "score": 4,
+   "why": "đụng đúng việc hỏi ChatGPT"
+  },
+  "plain": {
+   "score": 4,
+   "why": "chai, thìa, giọt rất dễ hình dung"
+  }
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 2, trộn với kịch bản video 04 và một bản nháp kém; sau đó sửa vài câu theo đúng gợi ý của giám khảo, không chấm lại"
+}

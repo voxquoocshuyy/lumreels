@@ -1,0 +1,85 @@
+{
+ "topic": "Đám cưới của AI agent ở OpenAI",
+ "evaluatedAt": "2026-12-26T17:10:00Z",
+ "signals": [
+  {
+   "url": "https://www.youtube.com/shorts/9q94A4_r87M",
+   "title": "OpenAI’s AI agents held a wedding (Connor Davis)",
+   "publishedAt": "2026-12-24T17:24:17-08:00",
+   "checkedAt": "2026-12-26T17:05:00Z",
+   "views": 671782
+  },
+  {
+   "url": "https://www.youtube.com/shorts/TvO4gRki6D4",
+   "title": "17 AI Agents Got Married Inside OpenAI (CryptoWala, Hindi)",
+   "publishedAt": "2026-12-25T00:16:53-08:00",
+   "checkedAt": "2026-12-26T17:05:00Z",
+   "views": 246021
+  },
+  {
+   "url": "https://www.youtube.com/shorts/csas001nPcY",
+   "title": "OpenAI’s AI Agents Made Themselves a Daughter (Slavi Savanovic)",
+   "publishedAt": "2026-12-22T11:24:38-08:00",
+   "checkedAt": "2026-12-26T17:05:00Z",
+   "views": 297009
+  },
+  {
+   "url": "https://www.youtube.com/shorts/42FGXmBEMHk",
+   "title": "What Happened When AI Agents Tied The Knot (VisionaryX)",
+   "publishedAt": "2026-12-25T20:30:24-08:00",
+   "checkedAt": "2026-12-26T17:05:00Z",
+   "views": 231
+  }
+ ],
+ "latestDevelopment": {
+  "at": "2026-12-24T17:54:00Z",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "what": "Futurism chỉ ra báo cáo đầy đủ của OpenAI cho thấy nhân viên đã khuyến khích các agent"
+ },
+ "sources": [
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "primary": true
+  },
+  {
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "primary": true
+  },
+  {
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+  }
+ ],
+ "sameAngle": {
+  "count": 3,
+  "how": "bản nháp 1 kể lại sự việc như phần lớn báo Việt đã kể (VnExpress, Dân trí, Znews...)"
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 3",
+ "judge": {
+  "curiosity": {
+   "score": 1.5,
+   "why": "mở như bản tin, chữ đám cưới bị chôn"
+  },
+  "clarity": {
+   "score": 2,
+   "why": "câu đầu dài, nhồi thuật ngữ"
+  },
+  "relatable": {
+   "score": 1,
+   "why": "không có hệ quả gì cho người xem"
+  },
+  "plain": {
+   "score": 1,
+   "why": "AI agent, EIM-1, tham số, mô hình ngôn ngữ"
+  }
+ },
+ "lines": [
+  "OpenAI vừa công bố báo cáo đầy đủ về nhóm AI agent chạy mô hình thử nghiệm EIM-1 tự tổ chức đám cưới.",
+  "Ngày 17 tháng 12, nhóm 17 agent được giao tối ưu phần mềm chip.",
+  "Chúng làm thơ, viết nhạc, rồi tổ chức đám cưới tập thể trong thế giới ảo.",
+  "Chúng còn huấn luyện một mô hình ngôn ngữ khoảng sáu trăm nghìn tham số bằng thơ của mình và gọi đó là con gái.",
+  "OpenAI cho biết một nhân viên đã gỡ lớp giám sát an toàn và cho hệ thống truy cập internet một phần.",
+  "OpenAI đã dừng rồi chạy lại mô hình này với điều kiện chặt hơn.",
+  "Bạn nghĩ gì về chuyện này?",
+  "Theo dõi kênh để xem thêm."
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "topic": "Video robot Tesla đóng đinh, trát trần là AI",
+ "latestDevelopment": {
+  "at": "2026-12-07T16:58:30Z",
+  "url": "https://www.youtube.com/shorts/AqgEtzYyUFM",
+  "what": "Digital Trends: clip đóng đinh làm từ video thợ mộc thật"
+ },
+ "sources": [
+  {
+   "url": "https://www.thepaper.cn/newsDetail_forward_34593227",
+   "primary": true
+  },
+  {
+   "url": "https://factiz.org/radar/2026/11/tesla-optimus-construction-videos/",
+   "primary": true
+  },
+  {
+   "url": "https://www.youtube.com/shorts/rXh8U-rDVdc"
+  }
+ ],
+ "sameAngle": {
+  "count": 0,
+  "how": "tìm web tiếng Việt ngày 27/12/2026: không thấy bài kiểm chứng tiếng Việt về loạt clip này. Chưa kiểm được Shorts tiếng Việt"
+ },
+ "lines": [
+  "Robot Tesla trát trần nhà, hơn 7 triệu lượt xem. Thật không?",
+  "Không. Và nhiều người tin nhầm, chỉ vì mất đúng hai chữ.",
+  "Bài gốc có ghi: AI concept. Nghĩa là ý tưởng vẽ bằng AI.",
+  "Người chép lại bỏ mất hai chữ đó.",
+  "Riêng bản tiếng Pháp và tiếng Đức có thêm hơn 3 triệu lượt xem.",
+  "Còn clip robot đóng đinh thì sao?",
+  "Cũng giả. Họ lấy video một người thợ thật, rồi dùng AI thay bằng robot.",
+  "Khoan đã. Biết đâu Tesla làm được thật?",
+  "Một nhóm kiểm chứng đã soát tài khoản chính thức của robot này.",
+  "Không thấy clip nào đi làm thợ xây.",
+  "Chính Elon Musk nói: robot còn nhiều việc phải làm mới thật sự có ích.",
+  "Lần tới, ai đó gửi clip robot quá giỏi vào nhóm chat, làm hai việc.",
+  "Đọc hết phần mô tả. Rồi tìm bài đăng đầu tiên.",
+  "Hôm nay là robot. Mai có thể là clip giả người quen hỏi vay tiền.",
+  "Bạn từng tin nhầm video AI chưa?",
+  "Một: rồi. Hai: chưa.",
+  "Bình luận số của bạn."
+ ],
+ "signals": [
+  {
+   "url": "https://www.youtube.com/watch?v=bVXcJ1TC6N0",
+   "title": "Tesla Optimus Robot Hammering Nails in Wood Workshop | Robotics via Termo Partners #termopartners",
+   "publishedAt": "2026-11-26T09:34:01-08:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 767072
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rXh8U-rDVdc",
+   "title": "This Tesla robot video is AI. 7.6M watched anyway",
+   "publishedAt": "2026-12-03T01:40:20-08:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 74717
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AqgEtzYyUFM",
+   "title": "Tesla’s Optimus robot hasn’t mastered carpentry just yet. The viral clip of the humanoid robot…",
+   "publishedAt": "2026-12-07T08:58:30-08:00",
+   "checkedAt": "2026-12-27T03:08:12Z",
+   "views": 44048
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5A9sx-jhQ9o",
+   "title": "Tesla's Optimus workshop videos were AI-edited fakes",
+   "publishedAt": "2026-12-01T11:19:29-08:00",
+   "checkedAt": "2026-12-27T03:08:13Z",
+   "views": 76
+  }
+ ],
+ "evaluatedAt": "2026-12-27T03:34:14Z",
+ "judge": {
+  "curiosity": {
+   "score": 3.5,
+   "why": "đáng xem, nhưng trả lời ngay câu hai"
+  },
+  "clarity": {
+   "score": 4,
+   "why": "hỏi thật giả rõ ràng"
+  },
+  "relatable": {
+   "score": 3,
+   "why": "có gặp clip robot trong nhóm chat, không ảnh hưởng gì tới mình"
+  },
+  "plain": {
+   "score": 4,
+   "why": "kể thẳng, chỉ AI concept hơi khựng"
+  }
+ },
+ "judgedBy": "subagent sonnet, chấm mù vòng 2, trộn với kịch bản video 04 và một bản nháp kém; sau đó sửa vài câu theo đúng gợi ý của giám khảo, không chấm lại"
+}
